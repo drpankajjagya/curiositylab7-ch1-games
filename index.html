@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="en" data-lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6C4CF1">
+<title>Class 7 Science · Chapter 1 Game World — The Ever-Evolving World of Science</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%AC%3C/text%3E%3C/svg%3E">
+<style>:root{--ind:#2E2A7A;--vio:#6C4CF1;--teal:#0FA3B1;--org:#F28C1E;--navy:#1F2350;--bg:#F4F2FF;--ok:#16A34A;--bad:#E11D48;--fs:1}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;overflow-x:clip}
+body{font-family:'Trebuchet MS','Segoe UI','Nirmala UI','Noto Sans Devanagari','Mangal','Noto Sans',system-ui,sans-serif;color:var(--navy);background:var(--bg) radial-gradient(circle at 10% 0,#E6E0FF 0,transparent 40%),radial-gradient(circle at 100% 30%,#D8F6F8 0,transparent 35%);background-attachment:fixed;font-size:calc(17px*var(--fs));line-height:1.4}
+html[data-lang=hi] body,html[data-lang=both] body{font-size:calc(18px*var(--fs));line-height:1.5}
+button,input,textarea{font-family:inherit;font-size:1em;color:inherit}
+button{cursor:pointer;min-height:44px;min-width:44px;touch-action:manipulation}
+/* language switch */
+html[data-lang=en] .hi{display:none!important}
+html[data-lang=hi] .en{display:none!important}
+html[data-lang=both] .hi{display:block;font-size:.88em;color:#4b4f86;font-weight:500}
+html[data-lang=both] .chip .hi,html[data-lang=both] .pill .hi{color:inherit}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 12px;color:#fff;background:linear-gradient(90deg,#2E2A7A,#6C4CF1 55%,#18B6C8);box-shadow:0 2px 10px #0003}
+.logo{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:24px;flex:none}
+.top h1{font-size:1.02em;margin:0;flex:1;min-width:150px;line-height:1.2}
+.top h1 small{display:block;font-weight:400;opacity:.9;font-size:.75em}
+.tbtns{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pill{background:#fff;color:var(--ind);border:none;border-radius:999px;padding:6px 13px;font-weight:700;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.pill.o{background:var(--org);color:#fff}
+.pill.off{opacity:.55}
+.lang{display:inline-flex;border-radius:999px;overflow:hidden;border:2px solid #fff}
+.lang button{border:0;background:transparent;color:#fff;padding:4px 10px;font-weight:700;min-height:36px}
+.lang button.on{background:#fff;color:var(--ind)}
+.stars{color:#F7A11A;letter-spacing:2px;white-space:nowrap}.stars .off{color:#d8d3f3}
+main{max-width:1100px;margin:0 auto;padding:16px 12px 60px}
+.view{display:none}.view.on{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:center;background:#fff;border-radius:22px;padding:16px;box-shadow:0 4px 18px #2E2A7A14}
+.hero img{width:100%;border-radius:16px;display:block}
+.hero .chap{display:inline-block;background:var(--vio);color:#fff;border-radius:999px;padding:2px 14px;font-weight:800;letter-spacing:.08em;font-size:.8em}
+.hero h2{margin:.3em 0;font-size:1.6em;color:var(--ind);line-height:1.2}
+.bigq{background:linear-gradient(90deg,#F7A11A,#E9781E);border-radius:14px;padding:10px 14px;color:var(--navy);font-weight:600;margin-top:10px}
+.bigq b{display:block;color:#fff;font-size:.72em;letter-spacing:.14em}
+.prog{height:14px;background:#ECE7FF;border-radius:99px;overflow:hidden;margin:8px 0 2px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--vio));border-radius:99px;transition:width .5s}
+.sec-t{margin:22px 4px 8px;color:var(--ind);font-size:1.15em}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{position:relative;background:#fff;border:3px solid transparent;border-radius:20px;padding:14px;text-align:left;box-shadow:0 4px 14px #2E2A7A12;transition:transform .15s,border-color .15s;min-height:160px;display:flex;flex-direction:column;gap:6px}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--c,var(--vio));outline:none}
+.num{width:42px;height:42px;border-radius:50%;display:inline-grid;place-items:center;color:#fff;font-size:1.3em;flex:none;background:var(--c)}
+.card h3{margin:2px 0 0;font-size:1.02em;color:var(--ind);line-height:1.25}
+.card p{margin:0;font-size:.8em;color:#55597a;flex:1}
+.card .stars{font-size:1.2em}
+.card.locked{filter:grayscale(.9);opacity:.7}
+.path{font-size:.7em;color:var(--c);font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.card.wide{background:linear-gradient(135deg,#FFF1DE,#FFE3EF)}
+.shead{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.shead h2{margin:0;color:var(--ind);flex:1;min-width:200px;line-height:1.2}
+.back{background:#fff;border:2px solid var(--vio);color:var(--vio);border-radius:999px;padding:6px 14px;font-weight:700}
+.box{background:#fff;border-radius:20px;padding:16px;box-shadow:0 4px 14px #2E2A7A12;margin-bottom:14px}
+.intro{border-left:8px solid var(--c);}
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.gcard{background:#fff;border:3px solid transparent;border-radius:18px;padding:14px;text-align:left;display:flex;gap:12px;align-items:center;box-shadow:0 4px 14px #2E2A7A12}
+.gcard:hover{border-color:var(--c)}
+.gcard .gi{font-size:2em;flex:none}
+.gcard h4{margin:0;color:var(--ind);line-height:1.2}
+.gcard small{color:#6a6e93}
+.ginst{background:#EEF9FA;border-radius:12px;padding:8px 12px;margin:8px 0;font-weight:600}
+.gscore{display:flex;gap:8px;align-items:center;font-weight:800}
+.fb{min-height:46px;margin-top:10px;border-radius:12px;padding:8px 12px;font-weight:600;display:none}
+.fb.show{display:block}.fb.ok{background:#DCFCE7;color:#14532D}.fb.bad{background:#FFE4E6;color:#881337}.fb.info{background:#E0E7FF;color:#312E81}
+/* quiz */
+.qbox{font-size:1.1em;font-weight:700;margin:6px 0 12px;color:var(--ind)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;border:3px solid #DDD7FF;border-radius:14px;padding:10px 12px;font-weight:600;min-height:52px}
+.opt:hover:not(:disabled){border-color:var(--vio);background:#F7F5FF}
+.opt .l{width:30px;height:30px;border-radius:50%;background:#ECE7FF;color:var(--ind);display:grid;place-items:center;font-weight:800;flex:none}
+.opt.ok{background:#DCFCE7;border-color:var(--ok)}.opt.ok .l{background:var(--ok);color:#fff}
+.opt.bad{background:#FFE4E6;border-color:var(--bad);animation:shake .35s}.opt.bad .l{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.nextb{margin-top:12px;background:var(--vio);color:#fff;border:0;border-radius:999px;padding:8px 22px;font-weight:800;display:none}
+.nextb.show{display:inline-block}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.shake{animation:shake .35s}
+/* sort */
+.pool{display:flex;flex-wrap:wrap;gap:8px;min-height:60px;padding:10px;background:#fff;border:3px dashed #C9C2F5;border-radius:16px;margin-bottom:12px}
+.chip{background:#fff;border:2px solid var(--vio);color:var(--ind);border-radius:12px;padding:8px 12px;font-weight:700;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;box-shadow:0 2px 6px #0002;max-width:100%}
+.chip.sel{background:var(--vio);color:#fff;box-shadow:0 0 0 4px #6C4CF155}
+.chip.ghost{position:fixed;z-index:99;pointer-events:none;opacity:.9;transform:rotate(-3deg)}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.bin{border:4px solid var(--c);border-radius:18px;background:#fff;min-height:130px;padding:8px;display:flex;flex-direction:column;gap:6px;transition:background .15s}
+.bin.over,.bin.hot{background:color-mix(in srgb,var(--c) 14%,#fff)}
+.bin h4{margin:0;text-align:center;color:#fff;background:var(--c);border-radius:10px;padding:6px}
+.bin .chip{cursor:default;border-color:var(--c);font-size:.9em;box-shadow:none;animation:pop .3s}
+@keyframes pop{from{transform:scale(.6)}to{transform:scale(1)}}
+/* seq/match */
+.seqs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sq{background:#fff;border:3px solid #DDD7FF;border-radius:16px;padding:12px;text-align:center;position:relative;font-weight:700}
+.sq b{display:block;color:var(--ind);font-size:1.1em}
+.sq small{display:block;color:#55597a;font-weight:500;font-size:.8em}
+.sq .n{position:absolute;top:-10px;left:-6px;width:30px;height:30px;border-radius:50%;background:var(--ok);color:#fff;display:none;place-items:center;font-weight:800}
+.sq.done{background:#DCFCE7;border-color:var(--ok)}.sq.done .n{display:grid}
+.mcols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mc{display:flex;flex-direction:column;gap:8px}
+.mt{background:#fff;border:3px solid #DDD7FF;border-radius:14px;padding:10px;text-align:left;font-weight:600;font-size:.92em}
+.mt.sel{border-color:var(--vio);background:#F0ECFF;box-shadow:0 0 0 3px #6C4CF144}
+.mt.done{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,#fff);cursor:default}
+/* blanks */
+.sent{font-size:1.15em;line-height:2.1;background:#fff;border-radius:16px;padding:14px}
+.slot{display:inline-block;min-width:90px;min-height:38px;border-bottom:4px solid var(--vio);background:#F0ECFF;border-radius:8px 8px 0 0;padding:0 8px;vertical-align:middle;text-align:center;font-weight:800;color:var(--vio);line-height:34px;cursor:pointer}
+.slot.cur{background:#FFF1DE;border-color:var(--org)}
+.slot.okk{background:#DCFCE7;border-color:var(--ok);color:#14532D}
+.slot.no{background:#FFE4E6;border-color:var(--bad);color:var(--bad)}
+.slot .en,.slot .hi{display:inline!important;font-size:1em!important;color:inherit!important}
+html[data-lang=en] .slot .hi,html[data-lang=both] .slot .hi{display:none!important}
+html[data-lang=hi] .slot .en{display:none!important}
+html[data-lang=both] .slot .en{display:inline!important}
+.wbox{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding:10px;background:#FFF8E8;border:3px dashed var(--org);border-radius:16px}
+.wbox .chip{touch-action:manipulation;cursor:pointer}
+.wbox .chip:disabled,.wbox .chip.used{opacity:.3;pointer-events:none}
+.chip .hi{display:inline}
+html[data-lang=both] .chip .hi{display:block}
+html[data-lang=both] .chip .en+.hi{font-size:.85em}
+.btn{background:var(--vio);color:#fff;border:0;border-radius:999px;padding:10px 24px;font-weight:800;margin-top:12px;box-shadow:0 3px 0 #4a30c0}
+.btn.alt{background:var(--org);box-shadow:0 3px 0 #b86306}
+.btn.ghost{background:#fff;color:var(--vio);border:2px solid var(--vio);box-shadow:none}
+.btn:disabled{opacity:.4}
+/* scramble */
+.hint{font-weight:600;margin:6px 0 12px;background:#fff;border-radius:12px;padding:8px 12px}
+.ans,.tiles{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.lt{width:42px;height:48px;border-radius:10px;border:3px solid var(--vio);background:#fff;font-weight:800;font-size:1.3em;display:grid;place-items:center;color:var(--ind);padding:0;min-width:0;min-height:0}
+.ans .lt{background:#F0ECFF}.ans .lt.empty{background:#fff;border-style:dashed;border-color:#C9C2F5}
+.tiles .lt:disabled{opacity:.25}
+.ans.okk .lt{background:#DCFCE7;border-color:var(--ok)}
+/* word search */
+.ws{display:grid;gap:3px;justify-content:center;margin:10px auto;touch-action:manipulation;user-select:none}
+.wc{width:clamp(28px,8.2vw,40px);height:clamp(28px,8.2vw,40px);display:grid;place-items:center;background:#fff;border-radius:8px;font-weight:800;color:var(--ind);border:2px solid #DDD7FF;padding:0;min-width:0;min-height:0;font-size:clamp(14px,4vw,19px)}
+.wc.st{background:var(--org);color:#fff;border-color:var(--org)}
+.wc.fd{color:#fff;border-color:transparent}
+.wl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.wl span{background:#fff;border-radius:999px;padding:4px 12px;font-weight:700;border:2px solid #DDD7FF}
+.wl span.fd{text-decoration:line-through;background:#DCFCE7;border-color:var(--ok);color:#166534}
+.wl small{font-weight:500;color:#6a6e93}
+/* memory */
+.mem{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(min-width:700px){.mem{grid-template-columns:repeat(4,1fr)}}
+.mcard{perspective:600px;height:100px;background:none;border:0;padding:0}
+.mcard .in{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.mcard.up .in,.mcard.done .in{transform:rotateY(180deg)}
+.mcard .f,.mcard .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;display:grid;place-items:center;padding:6px;text-align:center;font-weight:700;font-size:.85em;line-height:1.2}
+.mcard .f{background:linear-gradient(135deg,var(--vio),var(--teal));color:#fff;font-size:2em}
+.mcard .b{background:#fff;border:3px solid var(--vio);transform:rotateY(180deg);color:var(--ind)}
+.mcard.done .b{background:#DCFCE7;border-color:var(--ok)}
+/* results */
+.res{text-align:center;padding:20px}
+.res .big{font-size:3.2em;letter-spacing:6px}
+.res h2{color:var(--ind);margin:.2em 0}
+.res .acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* lab */
+details.lab{background:#fff;border-radius:18px;margin-bottom:12px;box-shadow:0 4px 14px #2E2A7A12;border-left:10px solid var(--c)}
+details.lab summary{padding:14px;font-weight:800;color:var(--ind);cursor:pointer;display:flex;gap:10px;align-items:center;list-style:none}
+details.lab summary::-webkit-details-marker{display:none}
+details.lab .body{padding:0 16px 16px}
+.lab h4{margin:14px 0 6px;color:var(--c)}
+.lab ol{padding-left:22px}.lab li{margin:6px 0}
+.chk{display:flex;gap:8px;align-items:center;padding:4px 0}.chk input{width:22px;height:22px;accent-color:var(--ok)}
+.safety{background:#FFF1DE;border-radius:14px;padding:6px 14px;border:2px solid var(--org)}
+.know{background:#E0F7FA;border-radius:14px;padding:10px 14px;border:2px solid var(--teal)}
+table.obs{border-collapse:collapse;width:100%;max-width:520px}
+table.obs th,table.obs td{border:2px solid #DDD7FF;padding:4px;text-align:center}
+table.obs th{background:#ECE7FF}
+.cell{width:100%;min-width:70px;border:0;border-radius:8px;background:#F4F2FF;font-weight:700}
+.cell.wet{background:#BFDBFE}.cell.damp{background:#FDE68A}.cell.dry{background:#BBF7D0}
+.turn{display:grid;gap:8px}.turn label{font-weight:700;display:block}
+textarea,.in-t{width:100%;border:3px solid #DDD7FF;border-radius:12px;padding:8px;min-height:70px;background:#fff;resize:vertical}
+.prac{background:#fff;border-radius:18px;padding:14px;margin-bottom:12px;box-shadow:0 4px 14px #2E2A7A12}
+.prac .tag{display:inline-block;background:var(--vio);color:#fff;border-radius:999px;padding:0 10px;font-weight:800;font-size:.8em}
+.prac .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.mini{background:#fff;border:2px solid var(--vio);color:var(--vio);border-radius:999px;padding:4px 14px;font-weight:700;min-height:38px}
+.mini.on{background:var(--vio);color:#fff}
+.reveal{margin-top:8px;background:#E0F7FA;border-radius:10px;padding:8px 12px;display:none}.reveal.show{display:block}
+/* cert */
+.certw{text-align:center}
+#certc{width:100%;max-width:900px;border-radius:14px;box-shadow:0 6px 24px #0003;background:#fff}
+/* modal */
+.modal{position:fixed;inset:0;background:#1F2350cc;z-index:50;display:none;place-items:center;padding:16px}
+.modal.on{display:grid}
+.mbox{background:#fff;border-radius:24px;padding:22px;max-width:440px;width:100%;text-align:center}
+.mbox h2{color:var(--ind);margin:.2em 0}
+.in-t{min-height:0;text-align:center;font-weight:700;font-size:1.2em}
+.mlang{display:flex;gap:8px;justify-content:center;margin:10px 0}
+.mlang button{border:2px solid var(--vio);background:#fff;color:var(--vio);border-radius:999px;padding:6px 16px;font-weight:700}
+.mlang button.on{background:var(--vio);color:#fff}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--navy);color:#fff;padding:10px 20px;border-radius:999px;z-index:60;transition:transform .3s;font-weight:700;pointer-events:none;max-width:92vw;text-align:center}
+#toast.on{transform:translateX(-50%) translateY(0)}
+#conf{position:fixed;inset:0;pointer-events:none;z-index:70}
+.foot{text-align:center;color:#6a6e93;font-size:.8em;margin-top:24px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.mcols{gap:8px}.top h1{font-size:.95em}}
+@media print{.top,.nobp,.back,.btn{display:none!important}body{background:#fff}}
+
+.top .hi,.top small .hi{color:#fff!important;opacity:.9}
+html[data-lang=both] .opt .hi,html[data-lang=both] .sq .hi{margin-top:2px}
+</style></head><body>
+<header class="top"><div class="logo">🔬</div><h1><span class="en">Chapter 1 Game World</span><span class="hi">अध्याय 1 गेम वर्ल्ड</span><small>Curiosity Lab Book · Class 7 · Science</small></h1>
+<div class="tbtns"><span class="pill o">⭐ <span id="tstars">0/0</span></span><span class="pill">🪙 <span id="tcoins">0</span></span><span class="pill">⏱ <span id="ttime">00:00</span></span>
+<button class="pill" id="bmus" aria-label="Music">🎵</button><button class="pill" id="bsfx" aria-label="Sound">🔊</button><button class="pill" id="home" aria-label="Home">🏠</button>
+<div class="lang"><button data-l="en">EN</button><button data-l="hi">हिन्दी</button><button data-l="both">EN+हि</button></div></div></header>
+<main><section class="view" id="v-home"></section><section class="view" id="v-zone"></section><section class="view" id="v-game"></section><section class="view" id="v-lab"></section><section class="view" id="v-prac"></section><section class="view" id="v-cert"></section></main>
+<div class="modal" id="modal"><div class="mbox"><div style="font-size:3em">🔬</div><h2><span class="en">Welcome, young scientist!</span><span class="hi">स्वागत है, छोटे वैज्ञानिक!</span></h2><p><span class="en">Type your name for your certificate:</span><span class="hi">प्रमाण-पत्र के लिए अपना नाम लिखो:</span></p>
+<input id="nm" class="in-t" maxlength="30" placeholder="Your name / आपका नाम" autocomplete="off"><div class="mlang"><button data-l="en">English</button><button data-l="hi">हिन्दी</button><button data-l="both">EN+हि</button></div><button class="btn" id="start">▶ <span class="en">Start</span><span class="hi">शुरू करो</span></button></div></div>
+<div id="toast"></div><canvas id="conf"></canvas>
+<script>const E=(en,hi)=>({en,hi});
+const TRUE_=E('True','सही'), FALSE_=E('False','गलत');
+// quiz item: right answer first, shuffled at render
+const Q=(q,right,wrong,why)=>({q,o:[right,...wrong],a:0,why});
+const QK=(q,opts,a,why)=>({q,o:opts,a,keep:1,why});
+const TF=(q,val,why)=>({q,o:[TRUE_,FALSE_],a:val?0:1,keep:1,why});
+
+const TOTAL_CHAPTER={title:E('The Ever-Evolving World of Science','विज्ञान की निरंतर बदलती दुनिया')};
+
+const ZONES=[
+{id:'z1',icon:'❓',color:'#F28C1E',title:E('Curious Questions','जिज्ञासु प्रश्न'),path:'Activity 1.1',
+ sub:E('Which questions can we test?','कौन-से प्रश्न हम जाँच सकते हैं?'),
+ intro:E('<b>Answer first, question later!</b> You get the answer — you invent the questions. A question that can be checked by doing an experiment is called a <b>testable question</b>.','<b>पहले उत्तर, बाद में प्रश्न!</b> आपको उत्तर मिलता है — प्रश्न आप बनाते हैं। जिस प्रश्न को प्रयोग करके जाँचा जा सके, उसे <b>जाँचने योग्य प्रश्न</b> (testable question) कहते हैं।'),
+ games:[
+ {type:'sort',icon:'🗂️',title:E('Sort the Question Cards','प्रश्न-कार्ड छाँटो'),
+  inst:E('Drag each card (or tap it, then tap a box) into the right column.','हर कार्ड को सही कॉलम में खींचो (या कार्ड छुओ, फिर डिब्बा छुओ)।'),
+  bins:[{id:'t',label:E('✅ We can test it','✅ हम इसे जाँच सकते हैं'),color:'#16A34A'},{id:'n',label:E('🚫 We cannot test it','🚫 हम इसे नहीं जाँच सकते'),color:'#E11D48'}],
+  items:[
+   {t:E('Does sugar dissolve faster in warm water?','क्या चीनी गर्म पानी में तेज़ी से घुलती है?'),b:'t',why:E('Yes — we can check it by doing an experiment.','हाँ — इसे प्रयोग करके जाँचा जा सकता है।')},
+   {t:E('Which colour is the prettiest?','कौन-सा रंग सबसे सुंदर है?'),b:'n',why:E('The answer depends on what each person likes.','उत्तर इस पर निर्भर है कि हर व्यक्ति को क्या पसंद है।')},
+   {t:E('Does a plant grow taller in sunlight or in shade?','क्या पौधा धूप में ज़्यादा लंबा होता है या छाँव में?'),b:'t',why:E('It can be checked by doing an experiment.','इसे प्रयोग करके जाँचा जा सकता है।')},
+   {t:E('Which fruit tastes the best?','कौन-सा फल सबसे स्वादिष्ट है?'),b:'n',why:E('It depends on each person’s opinion.','यह हर व्यक्ति की राय पर निर्भर है।')},
+   {t:E('Is cricket better than football?','क्या क्रिकेट फ़ुटबॉल से बेहतर है?'),b:'n',why:E('An experiment cannot settle this — it is an opinion.','प्रयोग से इसका फ़ैसला नहीं हो सकता — यह राय है।')},
+   {t:E('Does a wet cloth dry faster in sunlight or in shade?','क्या गीला कपड़ा धूप में जल्दी सूखता है या छाँव में?'),b:'t',why:E('A fair test can answer it (Activity 1.2).','निष्पक्ष परीक्षण से इसका उत्तर मिल सकता है (गतिविधि 1.2)।')},
+   {t:E('Which song is the best?','कौन-सा गीत सबसे अच्छा है?'),b:'n',why:E('Everyone may choose a different song — opinion.','हर कोई अलग गीत चुन सकता है — यह राय है।')}
+  ]},
+ {type:'blanks',icon:'✏️',title:E('Complete the Conclusion','निष्कर्ष पूरा करो'),
+  inst:E('Tap a word from the Word Box to fill each blank, then press Check.','शब्द-पेटी से शब्द छुओ और खाली जगह भरो, फिर जाँचो।'),
+  text:E('One answer can have {0} different questions. A question that we can check by doing an {1} is called a {2} question. “Which fruit tastes the best?” depends on each person’s {3}, so we cannot test it.','एक ही उत्तर के लिए {0} अलग-अलग प्रश्न हो सकते हैं। जिस प्रश्न को हम {1} करके जाँच सकते हैं, उसे {2} प्रश्न कहते हैं। “कौन-सा फल सबसे स्वादिष्ट है?” हर व्यक्ति की {3} पर निर्भर करता है, इसलिए हम इसे नहीं जाँच सकते।'),
+  words:[E('many','कई'),E('experiment','प्रयोग'),E('testable','जाँचने योग्य'),E('opinion','राय')]},
+ {type:'quiz',icon:'🧠',title:E('Question Quiz','प्रश्न-क्विज़'),
+  inst:E('Choose the correct answer.','सही उत्तर चुनो।'),
+  items:[
+   Q(E('In Activity 1.1, what do you get and what do you invent?','गतिविधि 1.1 में आपको क्या मिलता है और आप क्या बनाते हैं?'),E('You get the answer — you invent the questions','आपको उत्तर मिलता है — आप प्रश्न बनाते हैं'),[E('You get the question — you invent the answer','आपको प्रश्न मिलता है — आप उत्तर बनाते हैं'),E('You get a chart — you invent a lab','आपको चार्ट मिलता है — आप प्रयोगशाला बनाते हैं'),E('You get a result — you invent a rule','आपको परिणाम मिलता है — आप नियम बनाते हैं')]),
+   Q(E('A question that can be checked by doing an experiment is called a …','जिस प्रश्न को प्रयोग करके जाँचा जा सके, वह कहलाता है …'),E('testable question','जाँचने योग्य प्रश्न'),[E('opinion question','राय वाला प्रश्न'),E('answer card','उत्तर-कार्ड'),E('chart question','चार्ट प्रश्न')]),
+   Q(E('Why can’t we test “Which fruit tastes the best?”','हम “कौन-सा फल सबसे स्वादिष्ट है?” को क्यों नहीं जाँच सकते?'),E('The answer depends on what each person likes','उत्तर इस पर निर्भर है कि हर व्यक्ति को क्या पसंद है'),[E('Fruits cannot be weighed','फलों को तौला नहीं जा सकता'),E('Fruits are too small','फल बहुत छोटे होते हैं'),E('Nobody has tasted a fruit','किसी ने फल नहीं चखा')]),
+   Q(E('When you plan a test, what do you decide?','परीक्षण की योजना बनाते समय आप क्या तय करते हैं?'),E('What to change, what to measure and what to keep the same','क्या बदलना है, क्या नापना है और क्या समान रखना है'),[E('Which card is the prettiest','कौन-सा कार्ड सबसे सुंदर है'),E('Which group finishes first','कौन-सा समूह पहले पूरा करता है'),E('Which pen to use','कौन-सा पेन इस्तेमाल करना है')]),
+   Q(E('How do we sort the question cards on the chart?','चार्ट पर हम प्रश्न-कार्ड कैसे छाँटते हैं?'),E('“We can test it” and “We cannot test it” columns','“हम जाँच सकते हैं” और “हम नहीं जाँच सकते” कॉलम'),[E('Big and small questions','बड़े और छोटे प्रश्न'),E('Easy and hard questions','आसान और कठिन प्रश्न'),E('Long and short questions','लंबे और छोटे प्रश्न')])
+  ]}
+ ]},
+
+{id:'z2',icon:'☀️',color:'#0FA3B1',title:E('Sun or Shade','धूप या छाँव'),path:'Activity 1.2',
+ sub:E('A fair test with wet handkerchiefs','गीले रूमालों के साथ निष्पक्ष परीक्षण'),
+ intro:E('<b>Aim:</b> to find out, with a <b>fair test</b>, whether a wet cloth dries faster in sunlight or in shade. In a fair test we change only one thing.','<b>उद्देश्य:</b> निष्पक्ष परीक्षण (fair test) से यह पता लगाना कि गीला कपड़ा धूप में जल्दी सूखता है या छाँव में। निष्पक्ष परीक्षण में हम केवल एक चीज़ बदलते हैं।'),
+ games:[
+ {type:'seq',icon:'🔢',title:E('The Scientist’s Way','वैज्ञानिक का तरीका'),
+  inst:E('Tap the six steps in the order scientists follow them.','वैज्ञानिकों के छह चरणों को सही क्रम में छुओ।'),
+  items:[
+   {t:E('Observe','अवलोकन करो'),d:E('Notice something','कुछ ध्यान से देखो')},
+   {t:E('Ask','पूछो'),d:E('Ask a question','एक प्रश्न पूछो')},
+   {t:E('Predict','अनुमान लगाओ'),d:E('Make a smart guess','समझदारी से अनुमान लगाओ')},
+   {t:E('Test','परीक्षण करो'),d:E('Do a fair test','निष्पक्ष परीक्षण करो')},
+   {t:E('Record','दर्ज करो'),d:E('Write what you see','जो देखो उसे लिखो')},
+   {t:E('Conclude','निष्कर्ष निकालो'),d:E('Say what you found','बताओ कि तुमने क्या पाया')}]},
+ {type:'sort',icon:'⚖️',title:E('Change · Measure · Keep Same','बदलो · नापो · समान रखो'),
+  inst:E('In the handkerchief test, what do we change, measure or keep the same?','रूमाल वाले परीक्षण में हम क्या बदलते हैं, क्या नापते हैं और क्या समान रखते हैं?'),
+  bins:[{id:'c',label:E('🔁 We change','🔁 हम बदलते हैं'),color:'#F28C1E'},{id:'m',label:E('📏 We measure','📏 हम नापते हैं'),color:'#6C4CF1'},{id:'s',label:E('🟰 We keep the same','🟰 हम समान रखते हैं'),color:'#16A34A'}],
+  items:[
+   {t:E('The place — sun or shade','स्थान — धूप या छाँव'),b:'c',why:E('Only this one thing is changed.','केवल यही एक चीज़ बदली जाती है।')},
+   {t:E('How many minutes each handkerchief takes to dry','हर रूमाल को सूखने में कितने मिनट लगे'),b:'m',why:E('We note the time each one took.','हम हर एक का समय लिखते हैं।')},
+   {t:E('The amount of water (e.g. 100 mL in each bowl)','पानी की मात्रा (जैसे हर कटोरे में 100 mL)'),b:'s',why:E('The same amount of water for both.','दोनों के लिए पानी की मात्रा समान।')},
+   {t:E('The cloth — two same cotton handkerchiefs','कपड़ा — दो एक जैसे सूती रूमाल'),b:'s',why:E('Same kind of cloth for both.','दोनों में एक ही तरह का कपड़ा।')},
+   {t:E('The squeezing — gently, in the same way','निचोड़ना — हल्के से, एक ही तरीके से'),b:'s',why:E('Both are squeezed in the same way.','दोनों को एक ही तरीके से निचोड़ा जाता है।')}
+  ]},
+ {type:'blanks',icon:'✏️',title:E('Complete the Conclusion','निष्कर्ष पूरा करो'),
+  inst:E('Use the Word Box to complete the conclusion.','शब्द-पेटी से निष्कर्ष पूरा करो।'),
+  text:E('The handkerchief in the {0} dried faster than the one in the {1}. We kept the water, the cloth and the squeezing the {2}. We changed only {3} thing — the place.','{0} में टँगा रूमाल {1} में टँगे रूमाल से जल्दी सूखा। हमने पानी, कपड़े और निचोड़ने को {2} रखा। हमने केवल {3} चीज़ बदली — स्थान।'),
+  words:[E('sun','धूप'),E('shade','छाँव'),E('same','समान'),E('one','एक')]},
+ {type:'quiz',icon:'🧠',title:E('Handkerchief Quiz','रूमाल क्विज़'),
+  inst:E('Choose the correct answer.','सही उत्तर चुनो।'),
+  items:[
+   Q(E('Why did we pour the same amount of water on both handkerchiefs?','हमने दोनों रूमालों पर पानी की मात्रा समान क्यों रखी?'),E('In a fair test, only the thing we are testing is changed','निष्पक्ष परीक्षण में केवल वही चीज़ बदली जाती है जिसे हम जाँच रहे हैं'),[E('So the sun shines brighter','ताकि सूरज ज़्यादा तेज़ चमके'),E('So the string stays tight','ताकि रस्सी तनी रहे'),E('So the bowls look pretty','ताकि कटोरे सुंदर दिखें')]),
+   Q(E('Wet clothes dry because water slowly changes into water vapour and mixes with the air. This is called …','गीले कपड़े इसलिए सूखते हैं क्योंकि पानी धीरे-धीरे जलवाष्प में बदलकर हवा में मिल जाता है। इसे कहते हैं …'),E('evaporation','वाष्पीकरण'),[E('melting','पिघलना'),E('freezing','जमना'),E('dissolving','घुलना')]),
+   Q(E('How often do you touch a corner of each handkerchief to see if it is wet, damp or dry?','आप कितनी देर में हर रूमाल का कोना छूकर देखते हैं कि वह गीला, नम या सूखा है?'),E('Every 15 minutes','हर 15 मिनट में'),[E('Every 5 minutes','हर 5 मिनट में'),E('Every 2 hours','हर 2 घंटे में'),E('Only at the very end','केवल अंत में')]),
+   Q(E('For safety, how should the string be tied?','सुरक्षा के लिए रस्सी कैसे बाँधनी चाहिए?'),E('At chest height, away from paths where people walk or cycle','सीने की ऊँचाई पर, उन रास्तों से दूर जहाँ लोग चलते या साइकिल चलाते हैं'),[E('Across the path where people walk','उस रास्ते के आर-पार जहाँ लोग चलते हैं'),E('On the ground near the path','रास्ते के पास ज़मीन पर'),E('As high as you can reach','जितना ऊँचा पहुँच सको')]),
+   Q(E('Before the test, in “Predict first!”, what do you do?','परीक्षण से पहले “पहले अनुमान लगाओ!” में आप क्या करते हैं?'),E('Say which handkerchief you think will dry first, and why','बताते हैं कि कौन-सा रूमाल पहले सूखेगा, और क्यों'),[E('Hang both in the shade','दोनों को छाँव में टाँगते हैं'),E('Throw away one handkerchief','एक रूमाल फेंक देते हैं'),E('Write the conclusion','निष्कर्ष लिखते हैं')])
+  ]}
+ ]},
+
+{id:'z3',icon:'🍋',color:'#6C4CF1',title:E('One Thing, Many Sciences','एक चीज़, कई विज्ञान'),path:'Activity 1.3',
+ sub:E('A glass of nimbu paani','एक गिलास नींबू पानी'),
+ intro:E('<b>Aim:</b> to discover that one everyday thing raises questions from <b>many branches of science</b>. Nature is not split into subjects — people made the subjects.','<b>उद्देश्य:</b> यह जानना कि रोज़मर्रा की एक चीज़ से <b>विज्ञान की कई शाखाओं</b> के प्रश्न उठते हैं। प्रकृति विषयों में बँटी नहीं है — विषय लोगों ने बनाए हैं।'),
+ games:[
+ {type:'match',icon:'🔗',title:E('Question ↔ Branch','प्रश्न ↔ शाखा'),
+  inst:E('A glass of nimbu paani raises many questions. Match each question to its branch. Tap a question, then its branch.','नींबू पानी से कई प्रश्न उठते हैं। हर प्रश्न को उसकी शाखा से मिलाओ। पहले प्रश्न, फिर शाखा छुओ।'),
+  pairs:[
+   {l:E('Lemon juice tastes sour. Is it acidic, basic or neutral?','नींबू का रस खट्टा होता है। क्या यह अम्लीय, क्षारीय या उदासीन है?'),r:E('Chemistry','रसायन विज्ञान')},
+   {l:E('How did the lemon tree make the sugar and juice stored in its fruit?','नींबू के पेड़ ने अपने फल में जमा चीनी और रस कैसे बनाए?'),r:E('Plants','पौधे')},
+   {l:E('When sugar dissolves in water, does it become a new substance?','जब चीनी पानी में घुलती है, तो क्या वह नया पदार्थ बन जाती है?'),r:E('Changes','परिवर्तन')},
+   {l:E('What happens to the water and sugar after we drink them?','पानी और चीनी पीने के बाद उनका क्या होता है?'),r:E('Our body','हमारा शरीर')},
+   {l:E('Why does an ice cube melt faster in the drink than in the freezer?','बर्फ़ का टुकड़ा पेय में फ़्रीज़र से जल्दी क्यों पिघलता है?'),r:E('Heat','ऊष्मा')},
+   {l:E('Where was this water before it reached the tap?','नल तक पहुँचने से पहले यह पानी कहाँ था?'),r:E('Earth and water','पृथ्वी और जल')}
+  ]},
+ {type:'quiz',icon:'📖',title:E('Which Chapter?','कौन-सा अध्याय?'),
+  inst:E('The questions say “See Chapter …”. Which chapter explores each branch?','प्रश्नों में “देखें अध्याय …” लिखा है। हर शाखा किस अध्याय में है?'),
+  items:[
+   QK(E('Chemistry questions (acidic, basic, neutral) → See Chapter …','रसायन के प्रश्न (अम्लीय, क्षारीय, उदासीन) → देखें अध्याय …'),[E('2','2'),E('5','5'),E('7','7'),E('10','10')],0),
+   QK(E('Plants — how the lemon tree made sugar and juice → See Chapter …','पौधे — नींबू के पेड़ ने चीनी और रस कैसे बनाए → देखें अध्याय …'),[E('2','2'),E('9','9'),E('10','10'),E('7','7')],2),
+   QK(E('Changes — sugar dissolving in water → See Chapter …','परिवर्तन — चीनी का पानी में घुलना → देखें अध्याय …'),[E('5','5'),E('2','2'),E('9','9'),E('10','10')],0),
+   QK(E('Our body — what happens to water and sugar after we drink them → See Chapter …','हमारा शरीर — पानी और चीनी पीने के बाद क्या होता है → देखें अध्याय …'),[E('5','5'),E('7','7'),E('9','9'),E('2','2')],2),
+   QK(E('Heat — an ice cube melting; Earth and water — where tap water came from. Both → See Chapter …','ऊष्मा — बर्फ़ का पिघलना; पृथ्वी और जल — नल का पानी कहाँ से आया। दोनों → देखें अध्याय …'),[E('9','9'),E('7','7'),E('5','5'),E('10','10')],1)
+  ]},
+ {type:'sort',icon:'🧩',title:E('Branches of Science','विज्ञान की शाखाएँ'),
+  inst:E('Put each topic under its branch of science.','हर विषय को उसकी विज्ञान की शाखा में रखो।'),
+  bins:[{id:'p',label:E('⚡ Physics','⚡ भौतिक विज्ञान'),color:'#F28C1E'},{id:'c',label:E('⚗️ Chemistry','⚗️ रसायन विज्ञान'),color:'#0FA3B1'},{id:'b',label:E('🌿 Biology','🌿 जीव विज्ञान'),color:'#16A34A'}],
+  items:[
+   {t:E('Force','बल'),b:'p'},{t:E('Heat','ऊष्मा'),b:'p'},{t:E('Light','प्रकाश'),b:'p'},{t:E('Electricity','बिजली'),b:'p'},
+   {t:E('Radio waves','रेडियो तरंगें'),b:'p',why:E('J.C. Bose studied radio waves (physics).','जे.सी. बोस ने रेडियो तरंगों (भौतिकी) का अध्ययन किया।')},
+   {t:E('Substances and changes','पदार्थ और परिवर्तन'),b:'c'},
+   {t:E('Living things','जीवित चीज़ें'),b:'b'},
+   {t:E('Plant growth','पौधे की वृद्धि'),b:'b',why:E('J.C. Bose studied plant growth (biology).','जे.सी. बोस ने पौधों की वृद्धि (जीव विज्ञान) का अध्ययन किया।')}
+  ]}
+ ]},
+
+{id:'z4',icon:'🌱',color:'#E11D48',title:E('Meet a Scientist: J.C. Bose','वैज्ञानिक से मिलो: जे.सी. बोस'),path:'Meet a scientist',
+ sub:E('From radio waves to plant growth','रेडियो तरंगों से पौधों की वृद्धि तक'),
+ intro:E('<b>Jagadish Chandra Bose (1858–1937)</b> first studied radio waves and built instruments to send and detect them. Later he asked a new question: <i>do plants respond to the world around them?</i> To find out, he invented the <b>crescograph</b>, which could measure the tiny growth of a plant.','<b>जगदीश चंद्र बोस (1858–1937)</b> ने सबसे पहले रेडियो तरंगों का अध्ययन किया और उन्हें भेजने व पकड़ने के यंत्र बनाए। बाद में उन्होंने एक नया प्रश्न पूछा: <i>क्या पौधे अपने आसपास की दुनिया पर प्रतिक्रिया देते हैं?</i> यह जानने के लिए उन्होंने <b>क्रेस्कोग्राफ़</b> बनाया, जो पौधे की बहुत छोटी वृद्धि भी नाप सकता था।'),
+ games:[
+ {type:'quiz',icon:'🧠',title:E('Scientist Quiz','वैज्ञानिक क्विज़'),inst:E('Choose the correct answer.','सही उत्तर चुनो।'),
+  items:[
+   Q(E('What did J.C. Bose study first?','जे.सी. बोस ने सबसे पहले किसका अध्ययन किया?'),E('Radio waves','रेडियो तरंगें'),[E('Faraway stars','दूर के तारे'),E('Magnets','चुंबक'),E('Lemon trees','नींबू के पेड़')]),
+   Q(E('What new question did Bose ask later?','बोस ने बाद में कौन-सा नया प्रश्न पूछा?'),E('Do plants respond to the world around them?','क्या पौधे अपने आसपास की दुनिया पर प्रतिक्रिया देते हैं?'),[E('Which colour is the prettiest?','कौन-सा रंग सबसे सुंदर है?'),E('Does sugar dissolve in warm water?','क्या चीनी गर्म पानी में घुलती है?'),E('Where does tap water come from?','नल का पानी कहाँ से आता है?')]),
+   Q(E('What did the crescograph measure?','क्रेस्कोग्राफ़ क्या नापता था?'),E('The tiny growth of a plant','पौधे की बहुत छोटी वृद्धि'),[E('The temperature of air','हवा का तापमान'),E('The speed of radio waves','रेडियो तरंगों की गति'),E('The brightness of stars','तारों की चमक')]),
+   Q(E('Bose’s work shows how science grows when we …','बोस का काम दिखाता है कि विज्ञान तब बढ़ता है जब हम …'),E('cross from one subject into another','एक विषय से दूसरे विषय में जाते हैं'),[E('never ask questions','कभी प्रश्न नहीं पूछते'),E('keep only to one subject','केवल एक ही विषय तक सीमित रहते हैं'),E('avoid new instruments','नए यंत्रों से बचते हैं')]),
+   Q(E('Radio waves and plant growth belong to which two branches?','रेडियो तरंगें और पौधों की वृद्धि किन दो शाखाओं से जुड़ी हैं?'),E('Physics and biology','भौतिक विज्ञान और जीव विज्ञान'),[E('Chemistry and physics','रसायन और भौतिक विज्ञान'),E('Biology and chemistry','जीव विज्ञान और रसायन'),E('Earth science and chemistry','पृथ्वी विज्ञान और रसायन')])
+  ]},
+ {type:'quiz',icon:'✔️',title:E('True or False: Bose','सही या गलत: बोस'),inst:E('Is the statement true or false?','कथन सही है या गलत?'),
+  items:[
+   TF(E('J.C. Bose first studied radio waves.','जे.सी. बोस ने सबसे पहले रेडियो तरंगों का अध्ययन किया।'),true),
+   TF(E('The crescograph was invented to send radio messages.','क्रेस्कोग्राफ़ रेडियो संदेश भेजने के लिए बनाया गया था।'),false,E('It could measure the tiny growth of a plant.','यह पौधे की बहुत छोटी वृद्धि नाप सकता था।')),
+   TF(E('Bose later asked whether plants respond to the world around them.','बोस ने बाद में पूछा कि क्या पौधे अपने आसपास की दुनिया पर प्रतिक्रिया देते हैं।'),true),
+   TF(E('J.C. Bose studied only plants and never studied physics.','जे.सी. बोस ने केवल पौधों का अध्ययन किया, भौतिकी का कभी नहीं।'),false,E('He studied radio waves (physics) and plant growth (biology).','उन्होंने रेडियो तरंगों (भौतिकी) और पौधों की वृद्धि (जीव विज्ञान) दोनों का अध्ययन किया।')),
+   TF(E('Bose lived from 1858 to 1937.','बोस का जीवनकाल 1858 से 1937 था।'),true)
+  ]},
+ {type:'match',icon:'🔗',title:E('Bose Match-up','बोस मिलान'),
+  inst:E('Match each clue to the right word.','हर संकेत को सही शब्द से मिलाओ।'),
+  pairs:[
+   {l:E('Built instruments to send and detect them','इन्हें भेजने और पकड़ने के यंत्र बनाए'),r:E('Radio waves','रेडियो तरंगें')},
+   {l:E('Asked: do they respond to the world around them?','पूछा: क्या ये अपने आसपास की दुनिया पर प्रतिक्रिया देते हैं?'),r:E('Plants','पौधे')},
+   {l:E('Invented it to measure tiny growth','छोटी वृद्धि नापने के लिए बनाया'),r:E('Crescograph','क्रेस्कोग्राफ़')},
+   {l:E('His work crossed from one subject into another','उनका काम एक विषय से दूसरे विषय में गया'),r:E('Science grows','विज्ञान बढ़ता है')}
+  ]}
+ ]},
+
+{id:'z5',icon:'🦺',color:'#16A34A',title:E('Safety First!','पहले सुरक्षा!'),path:'Safety first',
+ sub:E('Safe lab habits from all three activities','तीनों गतिविधियों की सुरक्षित आदतें'),
+ intro:E('Every activity has a <b>Safety first!</b> box. Let’s check how well you remember the safe habits.','हर गतिविधि में एक <b>पहले सुरक्षा!</b> बॉक्स है। देखें, आपको सुरक्षित आदतें कितनी याद हैं।'),
+ games:[
+ {type:'sort',icon:'🗂️',title:E('Safe or Not Safe?','सुरक्षित या असुरक्षित?'),
+  inst:E('Sort each action into Safe or Not safe.','हर काम को सुरक्षित या असुरक्षित में छाँटो।'),
+  bins:[{id:'s',label:E('👍 Safe','👍 सुरक्षित'),color:'#16A34A'},{id:'u',label:E('⚠️ Not safe','⚠️ असुरक्षित'),color:'#E11D48'}],
+  items:[
+   {t:E('Show your test plan to your teacher first','पहले अपनी परीक्षण-योजना शिक्षक को दिखाना'),b:'s'},
+   {t:E('Tie the string at chest height','रस्सी को सीने की ऊँचाई पर बाँधना'),b:'s'},
+   {t:E('Wipe up spilt water at once','गिरा पानी तुरंत पोंछना'),b:'s',why:E('So that nobody slips.','ताकि कोई फिसले नहीं।')},
+   {t:E('Wear a cap and drink water in strong sun','तेज़ धूप में टोपी पहनना और पानी पीना'),b:'s'},
+   {t:E('Let an adult cut the lemon','नींबू किसी बड़े से कटवाना'),b:'s'},
+   {t:E('Taste or mix things in Activity 1.1','गतिविधि 1.1 में चीज़ें चखना या मिलाना'),b:'u',why:E('Use pens and paper only — no tasting or mixing.','केवल पेन और कागज़ — न चखना, न मिलाना।')},
+   {t:E('Tie the string where people walk or cycle','रस्सी वहाँ बाँधना जहाँ लोग चलते या साइकिल चलाते हैं'),b:'u'},
+   {t:E('Leave spilt water on the ground','गिरा पानी ज़मीन पर छोड़ देना'),b:'u'},
+   {t:E('Stand in strong sun for a long time','तेज़ धूप में देर तक खड़े रहना'),b:'u'},
+   {t:E('Cut the lemon yourself, without an adult','बिना किसी बड़े के खुद नींबू काटना'),b:'u'}
+  ]},
+ {type:'quiz',icon:'✔️',title:E('Safety True or False','सुरक्षा: सही या गलत'),inst:E('Is the statement true or false?','कथन सही है या गलत?'),
+  items:[
+   TF(E('Listen to every idea politely — there are no silly questions.','हर विचार को ध्यान से सुनो — कोई प्रश्न मूर्खतापूर्ण नहीं होता।'),true),
+   TF(E('Write clearly so that other groups can read your cards.','साफ़ लिखो ताकि दूसरे समूह तुम्हारे कार्ड पढ़ सकें।'),true),
+   TF(E('The lemon drink should be made only with an adult’s permission and help.','नींबू पानी केवल किसी बड़े की अनुमति और मदद से बनाना चाहिए।'),true),
+   TF(E('Spilt water can be left to dry on its own.','गिरे पानी को अपने आप सूखने के लिए छोड़ा जा सकता है।'),false,E('Wipe up spilt water at once so that nobody slips.','गिरा पानी तुरंत पोंछो ताकि कोई फिसले नहीं।')),
+   TF(E('Keep your fingers close to the knife while the lemon is cut.','नींबू कटते समय उँगलियाँ चाकू के पास रखो।'),false,E('Keep fingers away from the knife.','उँगलियाँ चाकू से दूर रखो।'))
+  ]}
+ ]},
+
+{id:'z6',icon:'🧩',color:'#2563EB',title:E('Science Puzzle Corner','विज्ञान पहेली कोना'),path:'Puzzle corner',
+ sub:E('Word games with chapter words','अध्याय के शब्दों वाली पहेलियाँ'),
+ intro:E('Unscramble, search and match the keywords of the chapter!','अध्याय के मुख्य शब्दों को सुलझाओ, ढूँढो और मिलाओ!'),
+ games:[
+ {type:'scramble',icon:'🔤',title:E('Word Unscramble','अक्षर सुलझाओ'),
+  inst:E('Tap the letters in the right order to make the word. Use the clue!','सही क्रम में अक्षर छुओ और शब्द बनाओ। संकेत देखो!'),
+  items:[
+   {w:'PREDICT',h:E('Make a smart guess','समझदारी से अनुमान लगाना')},
+   {w:'TESTABLE',h:E('A question we can check by doing an experiment','वह प्रश्न जिसे प्रयोग करके जाँचा जा सके')},
+   {w:'EVIDENCE',h:E('Scientists accept an idea when there is this from observations and experiments','वैज्ञानिक किसी विचार को तब मानते हैं जब अवलोकनों और प्रयोगों से यह मिले (प्रमाण)')},
+   {w:'CONCLUDE',h:E('Say what you found','बताओ कि तुमने क्या पाया')},
+   {w:'EVAPORATION',h:E('Water slowly changes into vapour and mixes with the air','पानी का धीरे-धीरे वाष्प बनकर हवा में मिलना')},
+   {w:'CRESCOGRAPH',h:E('The instrument J.C. Bose invented','जे.सी. बोस द्वारा बनाया गया यंत्र')}
+  ]},
+ {type:'wordsearch',icon:'🔍',title:E('Word Search','शब्द खोज'),
+  inst:E('Tap the first letter and then the last letter of a word. Words run across, down or diagonally.','शब्द का पहला अक्षर छुओ, फिर आख़िरी अक्षर। शब्द आड़े, खड़े या तिरछे हो सकते हैं।'),
+  words:[
+   {w:'TESTABLE',g:E('can be tested','जाँचने योग्य')},{w:'EVIDENCE',g:E('proof','प्रमाण')},{w:'PREDICT',g:E('smart guess','अनुमान')},
+   {w:'RECORD',g:E('write what you see','दर्ज करना')},{w:'OBSERVE',g:E('notice','अवलोकन')},{w:'PHYSICS',g:E('a branch','भौतिक विज्ञान')},
+   {w:'BIOLOGY',g:E('living things','जीव विज्ञान')},{w:'SHADE',g:E('not sunny','छाँव')}]},
+ {type:'memory',icon:'🃏',title:E('Memory Match','याददाश्त मिलान'),
+  inst:E('Flip two cards. Match each word with its meaning.','दो कार्ड पलटो। हर शब्द को उसके अर्थ से मिलाओ।'),
+  pairs:[
+   {a:E('testable question','जाँचने योग्य प्रश्न'),b:E('can be checked by an experiment','प्रयोग से जाँचा जा सकता है')},
+   {a:E('opinion','राय'),b:E('depends on what each person likes','हर व्यक्ति की पसंद पर निर्भर')},
+   {a:E('evaporation','वाष्पीकरण'),b:E('water slowly becomes vapour','पानी धीरे-धीरे वाष्प बनता है')},
+   {a:E('crescograph','क्रेस्कोग्राफ़'),b:E('measures tiny plant growth','पौधे की छोटी वृद्धि नापता है')},
+   {a:E('fair test','निष्पक्ष परीक्षण'),b:E('change only one thing','केवल एक चीज़ बदलना')},
+   {a:E('evidence','प्रमाण'),b:E('from observations and experiments','अवलोकनों और प्रयोगों से मिलता है')}
+  ]}
+ ]},
+
+{id:'z7',icon:'📝',color:'#D97706',title:E('Let’s Revise','चलो दोहराएँ'),path:'Let’s revise',
+ sub:E('The chapter’s own revision questions, as a game','अध्याय के अपने अभ्यास-प्रश्न, खेल के रूप में'),
+ intro:E('<b>Big question:</b> How does science keep changing as we ask new questions? Answer the revision questions A to D to find out.','<b>बड़ा प्रश्न:</b> नए प्रश्न पूछने पर विज्ञान कैसे बदलता रहता है? इसका उत्तर पाने के लिए अभ्यास-प्रश्न A से D हल करो।'),
+ games:[
+ {type:'quiz',icon:'🅰️',title:E('A. Choose the Correct Answer','क. सही उत्तर चुनो'),inst:E('Tick the right option.','सही विकल्प चुनो।'),
+  items:[
+   QK(E('Which of these is a testable question?','इनमें से कौन-सा जाँचने योग्य प्रश्न है?'),[E('Which colour is the most beautiful?','कौन-सा रंग सबसे सुंदर है?'),E('Does sugar dissolve faster in warm water?','क्या चीनी गर्म पानी में तेज़ी से घुलती है?'),E('Is cricket better than football?','क्या क्रिकेट फ़ुटबॉल से बेहतर है?'),E('Which song is the best?','कौन-सा गीत सबसे अच्छा है?')],1),
+   QK(E('In the handkerchief activity, which one thing did we change?','रूमाल वाली गतिविधि में हमने कौन-सी एक चीज़ बदली?'),[E('The amount of water','पानी की मात्रा'),E('The kind of cloth','कपड़े का प्रकार'),E('The place — sun or shade','स्थान — धूप या छाँव'),E('The person who squeezed','निचोड़ने वाला व्यक्ति')],2),
+   QK(E('J.C. Bose invented the crescograph to …','जे.सी. बोस ने क्रेस्कोग्राफ़ किसलिए बनाया …'),[E('measure the tiny growth of plants','पौधों की बहुत छोटी वृद्धि नापने के लिए'),E('send radio messages','रेडियो संदेश भेजने के लिए'),E('look at faraway stars','दूर के तारे देखने के लिए'),E('measure the temperature of air','हवा का तापमान नापने के लिए')],0),
+   QK(E('Science is called “ever-evolving” because …','विज्ञान को “निरंतर बदलता” इसलिए कहते हैं क्योंकि …'),[E('scientists never agree','वैज्ञानिक कभी सहमत नहीं होते'),E('new questions and evidence can improve old ideas','नए प्रश्न और प्रमाण पुराने विचारों को बेहतर बना सकते हैं'),E('old books get lost','पुरानी किताबें खो जाती हैं'),E('experiments are always wrong','प्रयोग हमेशा गलत होते हैं')],1,E('That is the big idea of the chapter!','यही अध्याय का मुख्य विचार है!'))
+  ]},
+ {type:'blanks',icon:'🅱️',title:E('B. Fill in the Blanks','ख. रिक्त स्थान भरो'),inst:E('Use the Word Box.','शब्द-पेटी का उपयोग करो।'),
+  text:E('Science often begins with a {0}. In a {1} test we change only one thing. Scientists accept an idea when there is {2} from observations and experiments.','विज्ञान अक्सर एक {0} से शुरू होता है। {1} परीक्षण में हम केवल एक चीज़ बदलते हैं। वैज्ञानिक किसी विचार को तब मानते हैं जब अवलोकनों और प्रयोगों से {2} मिलता है।'),
+  words:[E('question','प्रश्न'),E('fair','निष्पक्ष'),E('evidence','प्रमाण')]},
+ {type:'quiz',icon:'🅲',title:E('C. True or False?','ग. सही या गलत?'),inst:E('Circle one: True or False.','एक चुनो: सही या गलत।'),
+  items:[
+   TF(E('An idea in science can never change.','विज्ञान का कोई विचार कभी नहीं बदल सकता।'),false,E('New questions and evidence can improve old ideas.','नए प्रश्न और प्रमाण पुराने विचारों को बेहतर बना सकते हैं।')),
+   TF(E('Physics, chemistry and biology are often linked.','भौतिक विज्ञान, रसायन विज्ञान और जीव विज्ञान अक्सर आपस में जुड़े होते हैं।'),true),
+   TF(E('“Which fruit tastes best?” can be settled by an experiment.','“कौन-सा फल सबसे स्वादिष्ट है?” का फ़ैसला प्रयोग से हो सकता है।'),false,E('It depends on each person’s opinion.','यह हर व्यक्ति की राय पर निर्भर है।')),
+   TF(E('Repeating a test helps us trust the result.','परीक्षण दोहराने से हम परिणाम पर भरोसा कर पाते हैं।'),true)
+  ]},
+ {type:'quiz',icon:'🅳',title:E('D. Assertion and Reason','घ. कथन और कारण'),inst:E('Read Assertion (A) and Reason (R), then choose (a), (b), (c) or (d).','कथन (A) और कारण (R) पढ़ो, फिर (a), (b), (c) या (d) चुनो।'),
+  ar:true,
+  items:(()=>{const O=[E('(a) Both A and R are true, and R explains A.','(a) A और R दोनों सही हैं, और R से A की व्याख्या होती है।'),E('(b) Both A and R are true, but R does not explain A.','(b) A और R दोनों सही हैं, पर R से A की व्याख्या नहीं होती।'),E('(c) A is true, but R is false.','(c) A सही है, पर R गलत है।'),E('(d) A is false, but R is true.','(d) A गलत है, पर R सही है।')];
+   return [
+   QK(E('<b>Assertion (A):</b> We poured the same amount of water on both handkerchiefs.<br><b>Reason (R):</b> In a fair test, only the thing we are testing is changed.','<b>कथन (A):</b> हमने दोनों रूमालों पर पानी की मात्रा समान डाली।<br><b>कारण (R):</b> निष्पक्ष परीक्षण में केवल वही चीज़ बदली जाती है जिसे हम जाँच रहे हैं।'),O,0),
+   QK(E('<b>Assertion (A):</b> Once scientists explain something, the idea never changes.<br><b>Reason (R):</b> Scientists test ideas again with new tools and new observations.','<b>कथन (A):</b> वैज्ञानिक जब किसी बात की व्याख्या कर देते हैं, तो वह विचार कभी नहीं बदलता।<br><b>कारण (R):</b> वैज्ञानिक नए यंत्रों और नए अवलोकनों से विचारों को फिर से जाँचते हैं।'),O,3,E('A is false — ideas can change. R is true.','A गलत है — विचार बदल सकते हैं। R सही है।'))];})()}
+ ]}
+];
+
+const LAB=[
+{id:'a1',n:'1.1',icon:'❓',color:'#F28C1E',title:E('Curious questions: which ones can we test?','जिज्ञासु प्रश्न: कौन-से प्रश्न हम जाँच सकते हैं?'),
+ meta:E('⏱ 35 minutes · 👥 Groups of four · 🎯 Skills: questioning, sorting, planning','⏱ 35 मिनट · 👥 चार-चार के समूह · 🎯 कौशल: प्रश्न पूछना, छाँटना, योजना बनाना'),
+ aim:E('To make up questions for a given answer and sort them into questions we can test and questions we cannot test.','दिए गए उत्तर के लिए प्रश्न बनाना और उन्हें जाँचने योग्य और न जाँचने योग्य प्रश्नों में छाँटना।'),
+ extra:E('<b>Answer cards:</b> “Because it was kept in the shade.” · “Just add a little more water.” · “It floated!” · “About ten minutes.” · “The black one got hotter.” · “Only when the fan was on.”','<b>उत्तर-कार्ड:</b> “क्योंकि उसे छाँव में रखा गया था।” · “बस थोड़ा और पानी डाल दो।” · “वह तैरने लगा!” · “लगभग दस मिनट।” · “काला वाला ज़्यादा गर्म हुआ।” · “केवल तब जब पंखा चल रहा था।”'),
+ mats:[E('Small paper cards in three colours','तीन रंगों के छोटे कागज़ के कार्ड'),E('Sketch pens','स्केच पेन'),E('Chart paper with two columns','दो कॉलम वाला चार्ट पेपर'),E('Sand timer or a clock','रेत-घड़ी या घड़ी'),E('Notebook and pencil','कॉपी और पेंसिल')],
+ steps:[E('Your group chooses one answer card from the board.','आपका समूह बोर्ड से एक उत्तर-कार्ड चुनता है।'),E('Turn the sand timer. In 3 minutes, each person writes as many questions as possible that could have this answer — one question on each card.','रेत-घड़ी पलटो। 3 मिनट में हर व्यक्ति इस उत्तर के जितने ज़्यादा हो सकें उतने प्रश्न लिखे — हर कार्ड पर एक प्रश्न।'),E('Read all the cards aloud. Put each card in one of two columns on the chart: We can test it or We cannot test it.','सारे कार्ड ज़ोर से पढ़ो। हर कार्ड को चार्ट के दो कॉलमों में से एक में रखो: हम जाँच सकते हैं या हम नहीं जाँच सकते।'),E('Pick one testable question. Plan a test: what will you change, what will you measure and what will you keep the same?','एक जाँचने योग्य प्रश्न चुनो। परीक्षण की योजना बनाओ: तुम क्या बदलोगे, क्या नापोगे और क्या समान रखोगे?'),E('Share your chart and your plan with the class. Did another group sort a card differently? Talk about why.','अपना चार्ट और योजना कक्षा के साथ साझा करो। क्या किसी और समूह ने कोई कार्ड अलग तरह से छाँटा? कारण पर बात करो।')],
+ safety:[E('Use pens and paper only — no tasting or mixing anything today.','आज केवल पेन और कागज़ — कुछ चखना या मिलाना नहीं।'),E('If you later test a question, show your plan to your teacher first.','अगर आप बाद में कोई प्रश्न जाँचें, तो पहले अपनी योजना शिक्षक को दिखाएँ।'),E('Listen to every idea politely. There are no silly questions!','हर विचार को ध्यान से सुनो। कोई प्रश्न मूर्खतापूर्ण नहीं होता!'),E('Write clearly so that other groups can read your cards.','साफ़ लिखो ताकि दूसरे समूह तुम्हारे कार्ड पढ़ सकें।')],
+ know:E('A question that can be checked by doing an experiment is called a testable question. “Does sugar dissolve faster in warm water?” is testable. “Which colour is the prettiest?” is not — the answer depends on what each person likes. Good scientists turn big wonderings into small questions they can test.','जिस प्रश्न को प्रयोग करके जाँचा जा सके, उसे जाँचने योग्य प्रश्न कहते हैं। “क्या चीनी गर्म पानी में तेज़ी से घुलती है?” जाँचने योग्य है। “कौन-सा रंग सबसे सुंदर है?” नहीं है — उत्तर इस पर निर्भर है कि हर व्यक्ति को क्या पसंद है। अच्छे वैज्ञानिक बड़ी जिज्ञासाओं को छोटे प्रश्नों में बदलते हैं जिन्हें वे जाँच सकें।')},
+{id:'a2',n:'1.2',icon:'☀️',color:'#0FA3B1',title:E('Sun or shade: where do clothes dry faster?','धूप या छाँव: कपड़े कहाँ जल्दी सूखते हैं?'),
+ meta:E('⏱ About 90 minutes · 👥 Groups of three · 🎯 Skills: fair testing, recording','⏱ लगभग 90 मिनट · 👥 तीन-तीन के समूह · 🎯 कौशल: निष्पक्ष परीक्षण, दर्ज करना'),
+ aim:E('To find out, with a fair test, whether a wet cloth dries faster in sunlight or in shade.','निष्पक्ष परीक्षण से यह पता लगाना कि गीला कपड़ा धूप में जल्दी सूखता है या छाँव में।'),
+ extra:null,
+ mats:[E('Two same cotton handkerchiefs','दो एक जैसे सूती रूमाल'),E('Measuring cup or marked glass','मापने वाला कप या निशान लगा गिलास'),E('Two steel bowls and water','दो स्टील के कटोरे और पानी'),E('String and four clothes pegs','रस्सी और चार कपड़े टाँगने की क्लिप'),E('Watch or clock','घड़ी'),E('Notebook and pencil','कॉपी और पेंसिल')],
+ steps:[E('Pour the same amount of water, for example 100 mL, into each bowl.','हर कटोरे में पानी की समान मात्रा डालो, जैसे 100 mL।'),E('Dip one handkerchief in each bowl until it soaks up all the water. One person squeezes both gently in the same way.','हर कटोरे में एक रूमाल तब तक डुबाओ जब तक वह सारा पानी सोख न ले। एक व्यक्ति दोनों को हल्के से, एक ही तरीके से निचोड़े।'),E('Hang one handkerchief in sunlight and the other in shade, opened out flat. Write down the time.','एक रूमाल धूप में और दूसरा छाँव में खोलकर फैला दो। समय लिख लो।'),E('Every 15 minutes, touch a corner of each handkerchief. Is it wet, damp or dry? Fill in the table.','हर 15 मिनट में हर रूमाल का कोना छुओ। वह गीला है, नम है या सूखा? तालिका भरो।'),E('Stop when both are dry. How many minutes did each one take?','जब दोनों सूख जाएँ तब रुक जाओ। हर एक को कितने मिनट लगे?')],
+ safety:[E('Tie the string at chest height, away from paths where people walk or cycle.','रस्सी सीने की ऊँचाई पर बाँधो, उन रास्तों से दूर जहाँ लोग चलते या साइकिल चलाते हैं।'),E('Wipe up spilt water at once so that nobody slips.','गिरा पानी तुरंत पोंछो ताकि कोई फिसले नहीं।'),E('Do not stand in strong sun for long. Wear a cap and drink water.','तेज़ धूप में देर तक खड़े न रहो। टोपी पहनो और पानी पियो।')],
+ know:E('Wet clothes dry because water slowly changes into water vapour and mixes with the air. This is called evaporation. You will find out how the Sun’s heat reaches us in Chapter 7.','गीले कपड़े इसलिए सूखते हैं क्योंकि पानी धीरे-धीरे जलवाष्प में बदलकर हवा में मिल जाता है। इसे वाष्पीकरण (evaporation) कहते हैं। सूर्य की ऊष्मा हम तक कैसे पहुँचती है, यह आप अध्याय 7 में जानेंगे।'),table:true},
+{id:'a3',n:'1.3',icon:'🍋',color:'#6C4CF1',title:E('One thing, many sciences','एक चीज़, कई विज्ञान'),
+ meta:E('⏱ 25 minutes · 👥 Alone, then in pairs · 🎯 Skills: connecting ideas, questioning','⏱ 25 मिनट · 👥 पहले अकेले, फिर जोड़ी में · 🎯 कौशल: विचारों को जोड़ना, प्रश्न पूछना'),
+ aim:E('To discover that one everyday thing raises questions from many branches of science.','यह जानना कि रोज़मर्रा की एक चीज़ से विज्ञान की कई शाखाओं के प्रश्न उठते हैं।'),
+ extra:E('<b>A glass of nimbu paani:</b><br>🧪 <b>Chemistry</b> — acidic, basic or neutral? Litmus or turmeric paper (Chapter 2).<br>🌿 <b>Plants</b> — how the lemon tree made the sugar and juice (Chapter 10).<br>🔄 <b>Changes</b> — does dissolved sugar become a new substance? Can we get it back? (Chapter 5)<br>🧍 <b>Our body</b> — what happens to the water and sugar after we drink them? (Chapter 9)<br>🔥 <b>Heat</b> — why does ice melt faster in the drink than in the freezer? (Chapter 7)<br>🌍 <b>Earth and water</b> — where was this water before the tap: river, cloud or under the ground? (Chapter 7)','<b>एक गिलास नींबू पानी:</b><br>🧪 <b>रसायन विज्ञान</b> — अम्लीय, क्षारीय या उदासीन? लिटमस या हल्दी का कागज़ (अध्याय 2)।<br>🌿 <b>पौधे</b> — नींबू के पेड़ ने चीनी और रस कैसे बनाए (अध्याय 10)।<br>🔄 <b>परिवर्तन</b> — क्या घुली चीनी नया पदार्थ बन जाती है? क्या उसे वापस पा सकते हैं? (अध्याय 5)<br>🧍 <b>हमारा शरीर</b> — पानी और चीनी पीने के बाद उनका क्या होता है? (अध्याय 9)<br>🔥 <b>ऊष्मा</b> — बर्फ़ पेय में फ़्रीज़र से जल्दी क्यों पिघलती है? (अध्याय 7)<br>🌍 <b>पृथ्वी और जल</b> — नल तक आने से पहले यह पानी कहाँ था: नदी, बादल या ज़मीन के नीचे? (अध्याय 7)'),
+ mats:null,steps:null,
+ safety:[E('Make the drink only with an adult’s permission and help.','पेय केवल किसी बड़े की अनुमति और मदद से बनाओ।'),E('Let an adult cut the lemon. Keep fingers away from the knife.','नींबू किसी बड़े से कटवाओ। उँगलियाँ चाकू से दूर रखो।')],
+ know:E('Nature is not split into subjects — people made the subjects. J.C. Bose studied radio waves (physics) and plant growth (biology).','प्रकृति विषयों में बँटी नहीं है — विषय लोगों ने बनाए हैं। जे.सी. बोस ने रेडियो तरंगों (भौतिकी) और पौधों की वृद्धि (जीव विज्ञान) का अध्ययन किया।'),yourturn:true}
+];
+
+const PRACTICE=[
+ {id:'p1',tag:'1.1',q:E('Why is “Does a plant grow taller in sunlight or in shade?” a testable question?','“क्या पौधा धूप में ज़्यादा लंबा होता है या छाँव में?” जाँचने योग्य प्रश्न क्यों है?'),hint:E('Think: can it be checked by doing an experiment?','सोचो: क्या इसे प्रयोग करके जाँचा जा सकता है?'),ref:E('A question that can be checked by doing an experiment is called a testable question.','जिस प्रश्न को प्रयोग करके जाँचा जा सके, उसे जाँचने योग्य प्रश्न कहते हैं।')},
+ {id:'p2',tag:'1.1',q:E('Change this question so that it can be tested: “Is my fan a good fan?”','इस प्रश्न को ऐसे बदलो कि इसे जाँचा जा सके: “क्या मेरा पंखा अच्छा पंखा है?”'),hint:E('Turn “good” into something you can check by an experiment. What will you change, measure and keep the same?','“अच्छा” को ऐसी चीज़ में बदलो जिसे प्रयोग से जाँचा जा सके। तुम क्या बदलोगे, क्या नापोगे और क्या समान रखोगे?'),ref:null},
+ {id:'p3',tag:'1.1',q:E('Why did your group plan to keep some things the same in your test?','आपके समूह ने परीक्षण में कुछ चीज़ें समान रखने की योजना क्यों बनाई?'),hint:E('Remember what a fair test means.','याद करो कि निष्पक्ष परीक्षण का क्या अर्थ है।'),ref:E('In a fair test, only the thing we are testing is changed.','निष्पक्ष परीक्षण में केवल वही चीज़ बदली जाती है जिसे हम जाँच रहे हैं।')},
+ {id:'p4',tag:'1.2',q:E('Why did we pour the same amount of water on both handkerchiefs?','हमने दोनों रूमालों पर पानी की मात्रा समान क्यों रखी?'),hint:E('Which one thing did we want to change?','हम कौन-सी एक चीज़ बदलना चाहते थे?'),ref:E('In a fair test, only the thing we are testing is changed — here, the place.','निष्पक्ष परीक्षण में केवल वही चीज़ बदली जाती है जिसे हम जाँच रहे हैं — यहाँ, स्थान।')},
+ {id:'p5',tag:'1.2',q:E('Name one more thing that may make clothes dry faster. How would you test it fairly?','एक और चीज़ बताओ जिससे कपड़े जल्दी सूख सकते हैं। उसे निष्पक्ष तरीके से कैसे जाँचोगे?'),hint:E('Change only that one thing; keep the water, the cloth and the squeezing the same.','केवल वही एक चीज़ बदलो; पानी, कपड़ा और निचोड़ना समान रखो।'),ref:null},
+ {id:'p6',tag:'1.2',q:E('On a cloudy, rainy day, clothes take longer to dry. Why?','बादलों वाले, बरसाती दिन कपड़े सूखने में ज़्यादा समय लगता है। क्यों?'),hint:E('Think about evaporation and the Sun’s heat.','वाष्पीकरण और सूर्य की ऊष्मा के बारे में सोचो।'),ref:null},
+ {id:'p7',tag:'E1',q:E('Write one testable question about plants. How would you test it?','पौधों के बारे में एक जाँचने योग्य प्रश्न लिखो। तुम उसे कैसे जाँचोगे?'),hint:E('Use the same steps: observe, ask, predict, test, record, conclude.','वही चरण अपनाओ: अवलोकन, प्रश्न, अनुमान, परीक्षण, दर्ज करना, निष्कर्ष।'),ref:null},
+ {id:'p8',tag:'E2',q:E('Give one example of an everyday thing that involves two branches of science.','रोज़मर्रा की ऐसी एक चीज़ का उदाहरण दो जिसमें विज्ञान की दो शाखाएँ शामिल हों।'),hint:E('Think of a glass of nimbu paani, or of J.C. Bose’s work.','नींबू पानी के गिलास या जे.सी. बोस के काम के बारे में सोचो।'),ref:E('For example, J.C. Bose studied radio waves (physics) and plant growth (biology).','उदाहरण: जे.सी. बोस ने रेडियो तरंगों (भौतिकी) और पौधों की वृद्धि (जीव विज्ञान) का अध्ययन किया।')}
+];
+</script><script>const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const B=o=>typeof o==='string'?o:`<span class="en">${o.en}</span><span class="hi">${o.hi}</span>`;
+const T=o=>typeof o==='string'?o:(S.lang==='hi'?o.hi:o.en);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const KEY='sci7_ch1_gameworld_v1';
+let S={name:'',lang:'en',stars:{},best:{},coins:0,time:0,music:true,sfx:true,obs:{},mats:{},prac:{},pdone:{},turn:{},obj:''};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const TOTAL=ZONES.reduce((n,z)=>n+z.games.length,0);
+const UNLOCK=Math.ceil(TOTAL/2);
+const starCount=()=>Object.keys(S.stars).filter(k=>S.stars[k]).length;
+const zStars=z=>z.games.filter((g,i)=>S.stars[z.id+'-'+i]).length;
+const PAL=['#6C4CF1','#0FA3B1','#F28C1E','#E11D48','#16A34A','#2563EB','#D97706','#DB2777'];
+
+/* ---------- audio ---------- */
+let AC=null,musicT=null;
+function ac(){try{if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();}catch(e){}return AC}
+function tone(f,t,d,type='sine',v=.15){const a=ac();if(!a)return;const o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+d+.05)}
+function sfx(k){if(!S.sfx)return;const a=ac();if(!a)return;const t=a.currentTime;
+ if(k==='ok'){tone(660,t,.15,'triangle');tone(880,t+.1,.25,'triangle')}
+ else if(k==='bad'){tone(220,t,.2,'sawtooth',.08);tone(165,t+.12,.25,'sawtooth',.08)}
+ else if(k==='click'){tone(520,t,.07,'square',.05)}
+ else if(k==='star'){[523,659,784,1047].forEach((f,i)=>tone(f,t+i*.1,.3,'triangle',.18))}
+ else if(k==='win'){[523,659,784,659,784,1047].forEach((f,i)=>tone(f,t+i*.12,.35,'triangle',.18))}
+ else if(k==='flip'){tone(400,t,.08,'sine',.1)}}
+const NOTES=[523.25,587.33,659.25,783.99,880],MEL=[0,2,4,2,3,1,2,0,4,3,2,4,3,2,1,0];
+function musicStart(){if(musicT)return;let i=0;musicT=setInterval(()=>{if(!S.music||document.hidden)return;const a=ac();if(!a)return;const f=NOTES[MEL[i++%MEL.length]];tone(f,a.currentTime,.4,'triangle',.04);if(i%4===0)tone(f/2,a.currentTime,.9,'sine',.03)},430)}
+function toast(m){const t=$('#toast');t.innerHTML=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2200)}
+function confetti(){const c=$('#conf'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const P=Array.from({length:110},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,vx:Math.random()*4-2,vy:2+Math.random()*4,s:5+Math.random()*7,c:PAL[Math.floor(Math.random()*PAL.length)],r:Math.random()*6}));let n=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);x.restore()});if(++n<150)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})()}
+
+/* ---------- top bar / nav ---------- */
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function updTop(){$('#tstars').textContent=starCount()+'/'+TOTAL;$('#tcoins').textContent=S.coins;$('#ttime').textContent=fmt(S.time);$('#bmus').classList.toggle('off',!S.music);$('#bsfx').classList.toggle('off',!S.sfx);const gc=$('#gc');if(gc)gc.textContent=S.coins}
+function setLang(l){S.lang=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l==='hi'?'hi':'en';$$('.lang button,.mlang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));$$('[data-ph]').forEach(e=>e.placeholder=T(JSON.parse(e.dataset.ph)));save()}
+function nav(v){$$('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+v));scrollTo({top:0});updTop()}
+const backBtn=(act,label)=>`<button class="back" data-go="${act}">← ${B(label||E('Back','वापस'))}</button>`;
+
+/* ---------- home ---------- */
+function showHome(){
+ const sc=starCount(),pct=Math.round(sc/TOTAL*100);
+ let h=`<div class="hero"><img alt="Ananya and Kabir in the science lab" src="data:image/jpeg;base64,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"><div>
+ <span class="chap">${B(E('CHAPTER 1','अध्याय 1'))}</span><h2>${B(TOTAL_CHAPTER.title)}</h2>
+ <div>${B(E('Hello','नमस्ते'))}, <b>${esc(S.name||'Scientist')}</b>! ${B(E('Science is not a finished book of facts. It grows each time someone asks a new question, tests an idea and shares what they find.','विज्ञान तथ्यों की कोई पूरी हो चुकी किताब नहीं है। यह हर बार बढ़ता है जब कोई नया प्रश्न पूछता है, किसी विचार को परखता है और जो पाता है उसे साझा करता है।'))}</div>
+ <div class="bigq"><b>${B(E('BIG QUESTION','बड़ा प्रश्न'))}</b>${B(E('How does science keep changing as we ask new questions?','नए प्रश्न पूछने पर विज्ञान कैसे बदलता रहता है?'))}</div>
+ <div class="prog"><i style="width:${pct}%"></i></div><div><b>⭐ ${sc}/${TOTAL}</b> · ${pct}%</div></div></div>
+ <h3 class="sec-t">🗺️ ${B(E('Game Zones — one for every part of the chapter','गेम ज़ोन — अध्याय के हर भाग के लिए एक'))}</h3><div class="map">`;
+ ZONES.forEach((z,i)=>{const n=zStars(z);h+=`<button class="card" style="--c:${z.color}" data-zone="${i}"><span class="path">${z.path}</span><span class="num">${z.icon}</span><h3>${B(z.title)}</h3><p>${B(z.sub)}</p><div class="stars">${'★'.repeat(n)}<span class="off">${'★'.repeat(z.games.length-n)}</span></div></button>`});
+ const done=Object.values(S.pdone).filter(Boolean).length;
+ h+=`</div><h3 class="sec-t">🎒 ${B(E('More to explore','और खोजो'))}</h3><div class="map">
+ <button class="card" style="--c:#0FA3B1" data-go="lab"><span class="path">${B(E('Activities & Lab','गतिविधियाँ और प्रयोगशाला'))}</span><span class="num">🔬</span><h3>${B(E('Activities & Lab','गतिविधियाँ और प्रयोगशाला'))}</h3><p>${B(E('Materials, steps, safety and your own observation table.','सामग्री, चरण, सुरक्षा और आपकी अपनी अवलोकन तालिका।'))}</p></button>
+ <button class="card" style="--c:#F28C1E" data-go="prac"><span class="path">${B(E('Practice & Apply','अभ्यास और प्रयोग'))}</span><span class="num">✍️</span><h3>${B(E('Practice & Apply','अभ्यास और प्रयोग'))}</h3><p>${B(E('Think and answer questions. Write in your own words.','सोचो और उत्तर दो। अपने शब्दों में लिखो।'))}</p><div><b>${done}/${PRACTICE.length}</b> ✓</div></button>
+ <button class="card wide ${sc>=UNLOCK?'':'locked'}" style="--c:#DB2777" data-go="cert"><span class="path">${B(E('Final','अंतिम'))}</span><span class="num">🏆</span><h3>${B(E('My Certificate','मेरा प्रमाण-पत्र'))}</h3><p>${sc>=UNLOCK?B(E('Your certificate is ready!','आपका प्रमाण-पत्र तैयार है!')):B(E(`Collect ${UNLOCK} ⭐ to unlock (you have ${sc}).`,`खोलने के लिए ${UNLOCK} ⭐ जमा करो (आपके पास ${sc} हैं)।`))}</p></button></div>
+ <div class="foot">Curiosity Lab Book · Class 7 · Science Practical Manual · Chapter 1<br><button class="mini" id="reset">${B(E('Reset progress','प्रगति मिटाओ'))}</button> <button class="mini" id="rename">${B(E('Change name','नाम बदलो'))}</button></div>`;
+ $('#v-home').innerHTML=h;nav('home')}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- zone ---------- */
+function showZone(zi){const z=ZONES[zi],n=zStars(z);
+ let h=`<div class="shead">${backBtn('home',E('Map','नक्शा'))}<h2 style="--c:${z.color}">${z.icon} ${B(z.title)}<br><small style="font-weight:400;font-size:.6em">${B(z.sub)}</small></h2><div class="stars" style="font-size:1.5em">${'★'.repeat(n)}<span class="off">${'★'.repeat(z.games.length-n)}</span></div></div>
+ <div class="box intro" style="--c:${z.color}">${B(z.intro)}</div><div class="gcards" style="--c:${z.color}">`;
+ z.games.forEach((g,i)=>{const s=S.stars[z.id+'-'+i],b=S.best[z.id+'-'+i];h+=`<button class="gcard" data-game="${zi},${i}"><span class="gi">${g.icon}</span><div><h4>${B(g.title)}</h4><small>${s?'⭐ ':'☆ '}${b!=null?b+'%':B(E('Not played yet','अभी नहीं खेला'))}</small></div></button>`});
+ $('#v-zone').innerHTML=h+'</div>';nav('zone')}
+
+/* ---------- game frame ---------- */
+let cur=null;
+function showGame(zi,gi){const z=ZONES[zi],g=z.games[gi];cur={zi,gi};
+ const v=$('#v-game');v.style.setProperty('--c',z.color);
+ v.innerHTML=`<div class="shead"><button class="back" data-zone="${zi}">← ${B(z.title)}</button><h2>${g.icon} ${B(g.title)}</h2><div class="gscore">🪙 <span id="gc">${S.coins}</span></div></div><div class="ginst">💡 ${B(g.inst)}</div><div class="prog"><i id="gp"></i></div><div id="gbody" class="box"></div><div id="fb" class="fb"></div>`;
+ const ctl={
+  prog:(n,t)=>{$('#gp').style.width=(n/t*100)+'%'},
+  fb:(m,k)=>{const f=$('#fb');f.className='fb show '+(k||'info');f.innerHTML=B(m)},
+  ok:(first)=>{sfx('ok');if(first){S.coins+=10;updTop();save()}},
+  bad:()=>sfx('bad'),
+  finish:(pct)=>finish(zi,gi,pct)};
+ GAMES[g.type](g,$('#gbody'),ctl);nav('game')}
+function finish(zi,gi,pct){const z=ZONES[zi],key=z.id+'-'+gi;pct=Math.round(Math.max(0,Math.min(100,pct)));
+ const pass=pct>=60,first=pass&&!S.stars[key];if(pass)S.stars[key]=1;S.best[key]=Math.max(S.best[key]||0,pct);save();updTop();
+ sfx(pass?'win':'bad');if(first){setTimeout(()=>sfx('star'),600);confetti()}
+ const nxt=gi+1<z.games.length;
+ const msg=pct>=90?E('Superb! You are a star scientist!','शानदार! आप सितारा वैज्ञानिक हैं!'):pass?E('Well done! You earned a star.','शाबाश! आपने एक सितारा जीता।'):E('Good try! Score 60% or more to earn the star — try again.','अच्छा प्रयास! सितारे के लिए 60% या अधिक लाओ — फिर से कोशिश करो।');
+ $('#gbody').innerHTML=`<div class="res"><div class="big">${pass?'⭐':'💪'}</div><h2>${pct}%</h2><p>${B(msg)}</p><div class="acts"><button class="btn ghost" data-game="${zi},${gi}">🔁 ${B(E('Play again','फिर से खेलो'))}</button>${nxt?`<button class="btn" data-game="${zi},${gi+1}">${B(E('Next game','अगला खेल'))} ▶</button>`:`<button class="btn" data-zone="${zi}">${B(E('Back to zone','ज़ोन पर वापस'))}</button>`}</div></div>`;
+ $('#fb').className='fb';$('#gp').style.width='100%';
+ if(zStars(z)===z.games.length&&first)toast('🎉 '+B(E('Zone complete!','ज़ोन पूरा!')))}
+
+/* ---------- game types ---------- */
+const GAMES={};
+GAMES.quiz=(g,box,ctl)=>{let i=0,wrong=new Set();const N=g.items.length;
+ const L='ABCD'.split('');
+ function render(){const it=g.items[i];let ord=it.o.map((o,k)=>k);if(!it.keep)ord=shuffle(ord);
+  box.innerHTML=`<div class="qbox">${i+1}/${N} · ${B(it.q)}</div><div class="opts">${ord.map((k,j)=>`<button class="opt" data-k="${k}"><span class="l">${g.ar?'abcd'[k]:L[j]}</span><span>${B(it.o[k])}</span></button>`).join('')}</div><button class="nextb" id="nx">${i+1<N?B(E('Next ▶','आगे ▶')):B(E('Finish ✔','पूरा करो ✔'))}</button>`;
+  ctl.prog(i,N);$('#fb').className='fb';
+  $$('.opt',box).forEach(b=>b.onclick=()=>{const k=+b.dataset.k;if(k===it.a){b.classList.add('ok');$$('.opt',box).forEach(x=>x.disabled=true);ctl.ok(!wrong.has(i));ctl.fb(it.why?{en:'✅ '+it.why.en,hi:'✅ '+it.why.hi}:E('✅ Correct!','✅ सही!'),'ok');$('#nx').classList.add('show')}else{b.classList.add('bad');b.disabled=true;wrong.add(i);ctl.bad();ctl.fb(E('❌ Not quite — try another option.','❌ ठीक नहीं — दूसरा विकल्प आज़माओ।'),'bad')}});
+  $('#nx').onclick=()=>{sfx('click');if(++i<N)render();else ctl.finish((N-wrong.size)/N*100)}}
+ render()};
+
+GAMES.sort=(g,box,ctl)=>{const items=shuffle(g.items.map((it,k)=>({...it,k})));let left=items.length,wrong=new Set(),sel=null;
+ box.innerHTML=`<div class="pool" id="pool">${items.map(it=>`<div class="chip" data-k="${it.k}">${B(it.t)}</div>`).join('')}</div><div class="bins">${g.bins.map(b=>`<div class="bin" data-b="${b.id}" style="--c:${b.color}"><h4>${B(b.label)}</h4><div class="bc" style="display:flex;flex-direction:column;gap:6px"></div></div>`).join('')}</div>`;
+ const pool=$('#pool',box);ctl.prog(0,items.length);
+ function place(c,bin){const it=g.items[+c.dataset.k];
+  if(it.b===bin.dataset.b){c.classList.remove('sel');sel=null;$('.bc',bin).appendChild(c);ctl.ok(!wrong.has(it.t.en));ctl.fb(it.why?{en:'✅ '+it.why.en,hi:'✅ '+it.why.hi}:E('✅ Correct!','✅ सही!'),'ok');left--;ctl.prog(items.length-left,items.length);if(!left)setTimeout(()=>ctl.finish((items.length-wrong.size)/items.length*100),700)}
+  else{wrong.add(it.t.en);ctl.bad();c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');ctl.fb(E('❌ Not this box — think again!','❌ यह डिब्बा नहीं — फिर सोचो!'),'bad')}}
+ let drag=null;const binAt=e=>{const el=document.elementFromPoint(e.clientX,e.clientY);return el&&el.closest?el.closest('.bin'):null};
+ const clr=()=>$$('.bin',box).forEach(b=>b.classList.remove('hot'));
+ pool.addEventListener('pointerdown',e=>{const c=e.target.closest('.chip');if(!c)return;drag={c,x:e.clientX,y:e.clientY,g:null};try{c.setPointerCapture(e.pointerId)}catch(_){}});
+ pool.addEventListener('pointermove',e=>{if(!drag)return;if(!drag.g&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>8){const gh=drag.c.cloneNode(true);gh.classList.add('ghost');gh.style.width=drag.c.offsetWidth+'px';document.body.appendChild(gh);drag.g=gh;drag.c.style.opacity=.3}
+  if(drag.g){drag.g.style.left=(e.clientX-drag.g.offsetWidth/2)+'px';drag.g.style.top=(e.clientY-24)+'px';clr();const b=binAt(e);if(b)b.classList.add('hot')}});
+ const end=e=>{if(!drag)return;const d=drag;drag=null;clr();if(d.g){d.g.remove();d.c.style.opacity='';if(e.type==='pointerup'){const b=binAt(e);if(b)place(d.c,b)}}else if(e.type==='pointerup'){sfx('click');if(sel)sel.classList.remove('sel');sel=sel===d.c?null:d.c;if(sel)sel.classList.add('sel')}};
+ pool.addEventListener('pointerup',end);pool.addEventListener('pointercancel',end);
+ $$('.bin',box).forEach(b=>b.onclick=()=>{if(sel)place(sel,b)})};
+
+GAMES.seq=(g,box,ctl)=>{const N=g.items.length;let nx=0,wrong=new Set();const o=shuffle(g.items.map((_,k)=>k));
+ box.innerHTML=`<div class="seqs">${o.map(k=>`<button class="sq" data-k="${k}"><span class="n"></span><b>${B(g.items[k].t)}</b><small>${B(g.items[k].d)}</small></button>`).join('')}</div>`;ctl.prog(0,N);
+ $$('.sq',box).forEach(b=>b.onclick=()=>{if(b.classList.contains('done'))return;const k=+b.dataset.k;if(k===nx){b.classList.add('done');$('.n',b).textContent=nx+1;nx++;ctl.ok(!wrong.size||!wrong.has(k));ctl.prog(nx,N);ctl.fb(E(`✅ Step ${nx}!`,`✅ चरण ${nx}!`),'ok');if(nx===N)setTimeout(()=>ctl.finish((N-wrong.size)/N*100),700)}else{wrong.add(nx);ctl.bad();b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');ctl.fb(E('❌ That is not the next step. Think again!','❌ यह अगला चरण नहीं है। फिर सोचो!'),'bad')}})};
+
+GAMES.match=(g,box,ctl)=>{const N=g.pairs.length;let sel=null,done=0,wrong=new Set();const R=shuffle(g.pairs.map((_,k)=>k));
+ box.innerHTML=`<div class="mcols"><div class="mc">${g.pairs.map((p,k)=>`<button class="mt" data-s="l" data-k="${k}">${B(p.l)}</button>`).join('')}</div><div class="mc">${R.map(k=>`<button class="mt" data-s="r" data-k="${k}">${B(g.pairs[k].r)}</button>`).join('')}</div></div>`;ctl.prog(0,N);
+ $$('.mt',box).forEach(b=>b.onclick=()=>{if(b.classList.contains('done'))return;sfx('click');
+  if(b.dataset.s==='l'){$$('.mt[data-s=l]',box).forEach(x=>x.classList.remove('sel'));sel=b;b.classList.add('sel');return}
+  if(!sel){ctl.fb(E('Tap a left card first.','पहले बाएँ वाला कार्ड छुओ।'),'info');return}
+  const k=+sel.dataset.k;if(+b.dataset.k===k){const c=PAL[done%PAL.length];[sel,b].forEach(x=>{x.classList.remove('sel');x.classList.add('done');x.style.setProperty('--c',c)});sel=null;done++;ctl.ok(!wrong.has(k));ctl.prog(done,N);ctl.fb(E('✅ Matched!','✅ मिलान सही!'),'ok');if(done===N)setTimeout(()=>ctl.finish((N-wrong.size)/N*100),700)}
+  else{wrong.add(k);ctl.bad();b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');ctl.fb(E('❌ Not a match — try again.','❌ मेल नहीं खाता — फिर कोशिश करो।'),'bad')}})};
+
+GAMES.blanks=(g,box,ctl)=>{const n=g.words.length;const filled=Array(n).fill(null),st=Array(n).fill('');let cs=0,wrong=new Set();const order=shuffle(g.words.map((_,k)=>k));
+ const sent=l=>g.text[l].replace(/\{(\d)\}/g,(m,i)=>{i=+i;return `<span class="slot ${i===cs?'cur':''} ${st[i]}" data-i="${i}">${filled[i]==null?'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;':g.words[filled[i]][l]}</span>`});
+ function render(){const used=new Set(filled.filter(x=>x!=null));
+  box.innerHTML=`<div class="sent en">${sent('en')}</div><div class="sent hi">${sent('hi')}</div><div class="wbox"><b style="width:100%">📦 ${B(E('Word Box','शब्द-पेटी'))}</b>${order.map(k=>`<button class="chip ${used.has(k)?'used':''}" data-w="${k}">${B(g.words[k])}</button>`).join('')}</div><button class="btn" id="chk">${B(E('Check ✔','जाँचो ✔'))}</button>`;
+  ctl.prog(st.filter(x=>x==='okk').length,n);
+  $$('.slot',box).forEach(s=>s.onclick=()=>{const i=+s.dataset.i;if(st[i]==='okk')return;sfx('click');if(filled[i]!=null){filled[i]=null;st[i]=''}cs=i;render()});
+  $$('.wbox .chip',box).forEach(c=>c.onclick=()=>{const w=+c.dataset.w;let s=(cs!=null&&filled[cs]==null&&st[cs]!=='okk')?cs:filled.findIndex((f,i)=>f==null&&st[i]!=='okk');if(s<0)return;sfx('click');filled[s]=w;st[s]='';const nx=filled.findIndex((f,i)=>f==null);cs=nx<0?null:nx;render()});
+  $('#chk').onclick=()=>{if(filled.some(f=>f==null)){ctl.fb(E('Fill every blank first.','पहले सभी खाली जगह भरो।'),'info');return}
+   let bad=0;for(let i=0;i<n;i++){if(st[i]==='okk')continue;if(filled[i]===i)st[i]='okk';else{st[i]='no';wrong.add(i);bad++}}
+   if(!bad){ctl.ok(!wrong.size);render();ctl.fb(E('🎉 All correct!','🎉 सब सही!'),'ok');setTimeout(()=>ctl.finish((n-wrong.size)/n*100),900)}
+   else{ctl.bad();ctl.fb(E(`❌ ${bad} wrong — they will clear. Try again!`,`❌ ${bad} गलत — ये हट जाएँगे। फिर कोशिश करो!`),'bad');render();setTimeout(()=>{for(let i=0;i<n;i++)if(st[i]==='no'){st[i]='';filled[i]=null}cs=filled.findIndex(f=>f==null);render()},1100)}}}
+ render()};
+
+GAMES.scramble=(g,box,ctl)=>{const N=g.items.length;let i=0,wrong=new Set();
+ function render(){const w=g.items[i].w;let t=shuffle(w.split(''));let tries=0;while(t.join('')===w&&tries++<20)t=shuffle(t);let ans=[];
+  box.innerHTML=`<div class="qbox">${i+1}/${N}</div><div class="hint">🔎 ${B(g.items[i].h)}</div><div class="ans" id="ans"></div><div class="tiles" id="tiles"></div><div style="text-align:center"><button class="btn ghost" id="und">⌫ ${B(E('Undo','पीछे'))}</button> <button class="btn ghost" id="clr">✖ ${B(E('Clear','मिटाओ'))}</button></div>`;ctl.prog(i,N);$('#fb').className='fb';
+  const draw=()=>{$('#ans').innerHTML=w.split('').map((_,p)=>`<div class="lt ${ans[p]==null?'empty':''}">${ans[p]==null?'':t[ans[p]]}</div>`).join('');$('#tiles').innerHTML=t.map((c,k)=>`<button class="lt" data-k="${k}" ${ans.includes(k)?'disabled':''}>${c}</button>`).join('');
+   $$('#tiles .lt').forEach(b=>b.onclick=()=>{sfx('click');ans.push(+b.dataset.k);draw();if(ans.length===w.length)check()})};
+  const check=()=>{const s=ans.map(k=>t[k]).join('');if(s===w){$('#ans').classList.add('okk');ctl.ok(!wrong.has(i));ctl.fb({en:'✅ '+w+'!',hi:'✅ '+w+'!'},'ok');setTimeout(()=>{if(++i<N)render();else ctl.finish((N-wrong.size)/N*100)},900)}else{wrong.add(i);ctl.bad();const a=$('#ans');a.classList.add('shake');ctl.fb(E('❌ Not the word — try again!','❌ यह शब्द नहीं है — फिर कोशिश करो!'),'bad');setTimeout(()=>{ans=[];draw()},600)}};
+  $('#und').onclick=()=>{ans.pop();draw()};$('#clr').onclick=()=>{ans=[];draw()};draw()}
+ render()};
+
+GAMES.wordsearch=(g,box,ctl)=>{const N=10;let seed=11;const rnd=()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296};
+ const G=Array.from({length:N},()=>Array(N).fill(''));const dirs=[[0,1],[1,0],[1,1],[1,-1]];
+ [...g.words].sort((a,b)=>b.w.length-a.w.length).forEach(o=>{const w=o.w;for(let t=0;t<500;t++){const d=dirs[Math.floor(rnd()*4)],r=Math.floor(rnd()*N),c=Math.floor(rnd()*N),er=r+d[0]*(w.length-1),ec=c+d[1]*(w.length-1);if(er<0||er>=N||ec<0||ec>=N)continue;let ok=true;for(let k=0;k<w.length;k++){const x=G[r+d[0]*k][c+d[1]*k];if(x&&x!==w[k]){ok=false;break}}if(!ok)continue;for(let k=0;k<w.length;k++)G[r+d[0]*k][c+d[1]*k]=w[k];break}});
+ const AZ='ABCDEFGHIKLMNOPRSTUV';for(let r=0;r<N;r++)for(let c=0;c<N;c++)if(!G[r][c])G[r][c]=AZ[Math.floor(rnd()*AZ.length)];
+ const found=new Set();let first=null;
+ box.innerHTML=`<div class="ws" style="grid-template-columns:repeat(${N},auto)">${G.map((row,r)=>row.map((ch,c)=>`<button class="wc" data-r="${r}" data-c="${c}">${ch}</button>`).join('')).join('')}</div><div class="wl">${g.words.map(o=>`<span data-w="${o.w}">${o.w} <small>${B(o.g)}</small></span>`).join('')}</div>`;ctl.prog(0,g.words.length);
+ const cell=(r,c)=>$(`.wc[data-r="${r}"][data-c="${c}"]`,box);
+ $$('.wc',box).forEach(b=>b.onclick=()=>{sfx('click');const r=+b.dataset.r,c=+b.dataset.c;
+  if(!first){first=[r,c];b.classList.add('st');return}
+  if(first[0]===r&&first[1]===c){b.classList.remove('st');first=null;return}
+  const dr=r-first[0],dc=c-first[1],len=Math.max(Math.abs(dr),Math.abs(dc));cell(...first).classList.remove('st');
+  if(!(dr===0||dc===0||Math.abs(dr)===Math.abs(dc))){first=null;ctl.bad();ctl.fb(E('Words run in a straight line.','शब्द सीधी रेखा में होते हैं।'),'bad');return}
+  const sr=Math.sign(dr),sc=Math.sign(dc);let s='',cells=[];for(let k=0;k<=len;k++){const rr=first[0]+sr*k,cc=first[1]+sc*k;s+=G[rr][cc];cells.push([rr,cc])}
+  const hit=g.words.find(o=>(o.w===s||o.w===[...s].reverse().join(''))&&!found.has(o.w));first=null;
+  if(hit){found.add(hit.w);const col=PAL[found.size%PAL.length];cells.forEach(([rr,cc])=>{const e=cell(rr,cc);e.classList.add('fd');e.style.background=col});$(`.wl span[data-w="${hit.w}"]`,box).classList.add('fd');ctl.ok(true);ctl.prog(found.size,g.words.length);ctl.fb({en:'✅ Found '+hit.w+'!',hi:'✅ मिल गया: '+hit.w+'!'},'ok');if(found.size===g.words.length)setTimeout(()=>ctl.finish(100),800)}
+  else{ctl.bad();ctl.fb(E('❌ That is not one of the words. Try again!','❌ यह सूची का शब्द नहीं है। फिर कोशिश करो!'),'bad')}})};
+
+GAMES.memory=(g,box,ctl)=>{const P=g.pairs.length;let cards=shuffle(g.pairs.flatMap((p,k)=>[{k,t:p.a},{k,t:p.b}]));let open=[],lock=false,done=0,miss=0;
+ box.innerHTML=`<div class="mem">${cards.map((c,i)=>`<button class="mcard" data-i="${i}"><div class="in"><div class="f">❓</div><div class="b">${B(c.t)}</div></div></button>`).join('')}</div>`;ctl.prog(0,P);
+ $$('.mcard',box).forEach(b=>b.onclick=()=>{if(lock||b.classList.contains('up')||b.classList.contains('done'))return;sfx('flip');b.classList.add('up');open.push(b);
+  if(open.length===2){lock=true;const[a,c]=open;if(cards[+a.dataset.i].k===cards[+c.dataset.i].k){setTimeout(()=>{a.classList.replace('up','done');c.classList.replace('up','done');done++;open=[];lock=false;ctl.ok(true);ctl.prog(done,P);ctl.fb(E('✅ A match!','✅ जोड़ी मिल गई!'),'ok');if(done===P)setTimeout(()=>ctl.finish(100-miss*100/(2*P)),800)},500)}
+   else{miss++;setTimeout(()=>{a.classList.remove('up');c.classList.remove('up');open=[];lock=false;ctl.bad();ctl.fb(E('❌ Not a pair. Remember the cards!','❌ जोड़ी नहीं बनी। कार्ड याद रखो!'),'bad')},1000)}}})};
+
+/* ---------- lab ---------- */
+function showLab(){let h=`<div class="shead">${backBtn('home',E('Map','नक्शा'))}<h2>🔬 ${B(E('Activities & Lab','गतिविधियाँ और प्रयोगशाला'))}</h2></div><div class="box">${B(E('Do these activities with your teacher and classmates. Tick the materials, follow the steps and stay safe!','ये गतिविधियाँ अपने शिक्षक और सहपाठियों के साथ करो। सामग्री पर निशान लगाओ, चरणों का पालन करो और सुरक्षित रहो!'))}</div>`;
+ LAB.forEach((a,ai)=>{h+=`<details class="lab" style="--c:${a.color}" ${ai===1?'open':''}><summary><span class="num" style="--c:${a.color}">${a.icon}</span><span>${B(E('Activity '+a.n,'गतिविधि '+a.n))}: ${B(a.title)}</span></summary><div class="body"><div>${B(a.meta)}</div><h4>🎯 ${B(E('Aim','उद्देश्य'))}</h4><div>${B(a.aim)}</div>`;
+  if(a.extra)h+=`<h4>📌 ${B(E('Look & think','देखो और सोचो'))}</h4><div>${B(a.extra)}</div>`;
+  if(a.mats)h+=`<h4>🧰 ${B(E('Materials needed','आवश्यक सामग्री'))}</h4>`+a.mats.map((m,mi)=>`<label class="chk"><input type="checkbox" data-mat="${a.id}-${mi}" ${S.mats[a.id+'-'+mi]?'checked':''}><span>${B(m)}</span></label>`).join('');
+  if(a.steps)h+=`<h4>🪜 ${B(E('Let’s do it! Procedure','चलो करें! विधि'))}</h4><ol>${a.steps.map(s=>`<li>${B(s)}</li>`).join('')}</ol>`;
+  if(a.table){h+=`<h4>📋 ${B(E('Observation table — tap each box: wet → damp → dry','अवलोकन तालिका — हर खाने को छुओ: गीला → नम → सूखा'))}</h4><table class="obs"><tr><th>${B(E('Time after hanging (min)','टाँगने के बाद समय (मिनट)'))}</th><th>☀️ ${B(E('In the sun','धूप में'))}</th><th>🌳 ${B(E('In the shade','छाँव में'))}</th></tr>`+[15,30,45,60,75,90,105].map(t=>`<tr><td><b>${t}</b></td>${['sun','shade'].map(p=>`<td><button class="cell ${S.obs[t+p]||''}" data-obs="${t}${p}">${obsLbl(S.obs[t+p])}</button></td>`).join('')}</tr>`).join('')+`</table>`}
+  if(a.yourturn)h+=`<h4>✍️ ${B(E('Your turn! Choose a bicycle, a roti or a ceiling fan. Write one question for each branch.','तुम्हारी बारी! साइकिल, रोटी या छत का पंखा चुनो। हर शाखा के लिए एक प्रश्न लिखो।'))}</h4><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">${[['🚲',E('Bicycle','साइकिल')],['🫓',E('Roti','रोटी')],['🌀',E('Ceiling fan','छत का पंखा')]].map(([e,l],k)=>`<button class="mini ${S.obj==k?'on':''}" data-obj="${k}">${e} ${B(l)}</button>`).join('')}</div><div class="turn">${[['p',E('Physics (force, heat, light, electricity)','भौतिक विज्ञान (बल, ऊष्मा, प्रकाश, बिजली)')],['c',E('Chemistry (substances and changes)','रसायन विज्ञान (पदार्थ और परिवर्तन)')],['b',E('Biology (living things)','जीव विज्ञान (जीवित चीज़ें)')],['e',E('Earth and space','पृथ्वी और अंतरिक्ष')]].map(([k,l])=>`<div><label>${B(l)}</label><textarea data-turn="${k}" data-ph='${JSON.stringify({en:'Write your question…',hi:'अपना प्रश्न लिखो…'})}'>${esc(S.turn[k]||'')}</textarea></div>`).join('')}</div>`;
+  h+=`<h4>⚠️ ${B(E('Safety first!','पहले सुरक्षा!'))}</h4><div class="safety"><ul>${a.safety.map(s=>`<li>${B(s)}</li>`).join('')}</ul></div><h4>💡 ${B(E('Did you know?','क्या आप जानते हैं?'))}</h4><div class="know">${B(a.know)}</div></div></details>`});
+ $('#v-lab').innerHTML=h;nav('lab');setLang(S.lang)}
+const OBS=['','wet','damp','dry'];const obsLbl=v=>v==='wet'?'💧 '+T(E('wet','गीला')):v==='damp'?'🌫️ '+T(E('damp','नम')):v==='dry'?'☀️ '+T(E('dry','सूखा')):'—';
+
+/* ---------- practice ---------- */
+function showPrac(){const done=Object.values(S.pdone).filter(Boolean).length;
+ let h=`<div class="shead">${backBtn('home',E('Map','नक्शा'))}<h2>✍️ ${B(E('Practice & Apply','अभ्यास और प्रयोग'))}</h2><div class="gscore">✓ ${done}/${PRACTICE.length}</div></div><div class="box">${B(E('These are the “Think and answer” questions from the activities and the chapter revision. Write your answer in your own words, use the hint, then mark it done. Your answers stay on this device.','ये गतिविधियों और अध्याय-अभ्यास के “सोचो और उत्तर दो” प्रश्न हैं। अपने शब्दों में उत्तर लिखो, संकेत देखो और फिर पूरा चिह्नित करो। आपके उत्तर इसी डिवाइस में रहते हैं।'))}</div>`;
+ PRACTICE.forEach(p=>{h+=`<div class="prac"><span class="tag">${p.tag}</span> <b>${B(p.q)}</b><textarea data-prac="${p.id}" data-ph='${JSON.stringify({en:'Write your answer here…',hi:'यहाँ अपना उत्तर लिखो…'})}'>${esc(S.prac[p.id]||'')}</textarea><div class="row"><button class="mini" data-hint="${p.id}">💡 ${B(E('Hint','संकेत'))}</button>${p.ref?`<button class="mini" data-ref="${p.id}">📖 ${B(E('Check with the book','किताब से जाँचो'))}</button>`:''}<button class="mini ${S.pdone[p.id]?'on':''}" data-pd="${p.id}">${S.pdone[p.id]?'✅':'☐'} ${B(E('Done','पूरा'))}</button></div><div class="reveal" id="h-${p.id}">💡 ${B(p.hint)}</div>${p.ref?`<div class="reveal" id="r-${p.id}">📖 ${B(p.ref)}</div>`:''}</div>`});
+ $('#v-prac').innerHTML=h;nav('prac');setLang(S.lang)}
+
+/* ---------- certificate ---------- */
+function medal(){const s=starCount();return s>=Math.ceil(TOTAL*.85)?['🥇','GOLD · स्वर्ण','#D4A017']:s>=Math.ceil(TOTAL*.65)?['🥈','SILVER · रजत','#8A94A6']:['🥉','BRONZE · कांस्य','#B87333']}
+function showCert(){const sc=starCount();
+ if(sc<UNLOCK){$('#v-cert').innerHTML=`<div class="shead">${backBtn('home',E('Map','नक्शा'))}<h2>🏆 ${B(E('My Certificate','मेरा प्रमाण-पत्र'))}</h2></div><div class="box res"><div class="big">🔒</div><p>${B(E(`Collect ${UNLOCK} ⭐ to unlock your certificate. You have ${sc} so far.`,`प्रमाण-पत्र खोलने के लिए ${UNLOCK} ⭐ जमा करो। अभी आपके पास ${sc} हैं।`))}</p></div>`;nav('cert');return}
+ $('#v-cert').innerHTML=`<div class="shead">${backBtn('home',E('Map','नक्शा'))}<h2>🏆 ${B(E('My Certificate','मेरा प्रमाण-पत्र'))}</h2></div><div class="certw"><canvas id="certc" width="1200" height="850"></canvas><div><button class="btn" id="dl">⬇ ${B(E('Download PNG','PNG डाउनलोड'))}</button> <button class="btn alt" id="prt">🖨 ${B(E('Print','प्रिंट'))}</button></div></div>`;
+ nav('cert');drawCert();confetti();sfx('win');
+ $('#dl').onclick=()=>{const a=document.createElement('a');a.download='science-ch1-certificate.png';a.href=$('#certc').toDataURL('image/png');a.click()};$('#prt').onclick=()=>print()}
+function drawCert(){const c=$('#certc'),x=c.getContext('2d'),W=1200,H=850,F="'Trebuchet MS','Nirmala UI','Noto Sans Devanagari','Segoe UI',sans-serif";
+ const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#FFF8E8');g.addColorStop(1,'#E9F7FA');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.lineWidth=14;x.strokeStyle='#6C4CF1';x.strokeRect(24,24,W-48,H-48);x.lineWidth=4;x.strokeStyle='#F28C1E';x.strokeRect(46,46,W-92,H-92);
+ x.textAlign='center';const t=(s,y,sz,col,w='700')=>{x.fillStyle=col;x.font=`${w} ${sz}px ${F}`;x.fillText(s,W/2,y)};
+ t('🔬',130,70,'#000');t('CERTIFICATE OF ACHIEVEMENT',200,46,'#2E2A7A','800');t('उपलब्धि प्रमाण-पत्र',250,38,'#6C4CF1');
+ t('This is proudly awarded to · यह गर्व से प्रदान किया जाता है',320,26,'#55597a','500');
+ t(S.name||'Young Scientist',410,76,'#E11D48','800');x.fillStyle='#F28C1E';x.fillRect(300,430,600,5);
+ t('for completing Chapter 1: The Ever-Evolving World of Science',500,30,'#1F2350');
+ t('अध्याय 1: विज्ञान की निरंतर बदलती दुनिया पूरा करने के लिए',545,30,'#1F2350');
+ const m=medal();t(m[0],650,90,'#000');t(m[1],700,34,m[2],'800');
+ t(`⭐ ${starCount()}/${TOTAL}   ·   🪙 ${S.coins}   ·   ⏱ ${fmt(S.time)}`,752,32,'#2E2A7A');
+ t('Curiosity Lab Book · Class 7 · Science Practical Manual',780,20,'#6a6e93','500');}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const t=e.target.closest('button,[data-go],[data-zone],[data-game]');if(!t)return;
+ if(t.dataset.zone!=null&&!t.classList.contains('lang')){sfx('click');return showZone(+t.dataset.zone)}
+ if(t.dataset.game){sfx('click');const[a,b]=t.dataset.game.split(',').map(Number);return showGame(a,b)}
+ if(t.dataset.go){sfx('click');return ({home:showHome,lab:showLab,prac:showPrac,cert:showCert})[t.dataset.go]()}
+ if(t.dataset.l){setLang(t.dataset.l);return}
+ if(t.dataset.obs){const k=t.dataset.obs;S.obs[k]=OBS[(OBS.indexOf(S.obs[k]||'')+1)%4];save();sfx('click');t.className='cell '+(S.obs[k]||'');t.textContent=obsLbl(S.obs[k]);return}
+ if(t.dataset.obj!=null){S.obj=t.dataset.obj;save();$$('[data-obj]').forEach(b=>b.classList.toggle('on',b.dataset.obj===S.obj));return}
+ if(t.dataset.hint){$('#h-'+t.dataset.hint).classList.toggle('show');return}
+ if(t.dataset.ref){$('#r-'+t.dataset.ref).classList.toggle('show');return}
+ if(t.dataset.pd){S.pdone[t.dataset.pd]=!S.pdone[t.dataset.pd];save();sfx('ok');return showPrac()}
+ if(t.id==='bmus'){S.music=!S.music;save();updTop();if(S.music){ac();musicStart()}return}
+ if(t.id==='bsfx'){S.sfx=!S.sfx;save();updTop();return}
+ if(t.id==='home'){showHome();return}
+ if(t.id==='reset'){if(confirm('Reset all progress? / सारी प्रगति मिटाएँ?')){const n=S.name,l=S.lang;S={name:n,lang:l,stars:{},best:{},coins:0,time:0,music:S.music,sfx:S.sfx,obs:{},mats:{},prac:{},pdone:{},turn:{},obj:''};save();showHome()}return}
+ if(t.id==='rename'){openName();return}
+ if(t.id==='start'){const v=$('#nm').value.trim();if(!v){$('#nm').focus();toast('✏️ Please type your name / कृपया अपना नाम लिखें');return}S.name=v;save();$('#modal').classList.remove('on');ac();sfx('ok');if(S.music)musicStart();showHome()}
+});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.mat){S.mats[t.dataset.mat]=t.checked;save()}});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.prac){S.prac[t.dataset.prac]=t.value;save()}if(t.dataset.turn){S.turn[t.dataset.turn]=t.value;save()}});
+function openName(){$('#nm').value=S.name;$('#modal').classList.add('on');setTimeout(()=>$('#nm').focus(),100)}
+function unlock(){ac();if(S.music&&S.name)musicStart()}
+document.addEventListener('pointerdown',unlock,{once:true});
+setInterval(()=>{if(!document.hidden&&S.name){S.time++;if(S.time%5===0)save();$('#ttime').textContent=fmt(S.time)}},1000);
+setLang(S.lang);updTop();showHome();if(!S.name)openName();
+window.__gameReady=true;
+</script></body></html>
